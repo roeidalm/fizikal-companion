@@ -1,0 +1,19 @@
+{
+  "review": "Arbox Companion abstract mountain/checkmark brand, no people or account data; copied from pinned source manifest.",
+  "assets": {
+    "custom_components/fizikal_companion/brand/icon.png": "5b61e24144292bf756305a1c173b226aba2000fc68474522d0cd3e9c20a46eb2",
+    "custom_components/fizikal_companion/brand/dark_icon.png": "5b61e24144292bf756305a1c173b226aba2000fc68474522d0cd3e9c20a46eb2",
+    "custom_components/fizikal_companion/brand/icon@2x.png": "6416f49fbbd7a4f71d53a76f71bd8e82d98f1e20ce160ef5ad44d487b64fdb5e",
+    "custom_components/fizikal_companion/brand/logo.png": "5b61e24144292bf756305a1c173b226aba2000fc68474522d0cd3e9c20a46eb2",
+    "custom_components/fizikal_companion/brand/dark_logo.png": "5b61e24144292bf756305a1c173b226aba2000fc68474522d0cd3e9c20a46eb2",
+    "custom_components/fizikal_companion/brand/logo@2x.png": "6416f49fbbd7a4f71d53a76f71bd8e82d98f1e20ce160ef5ad44d487b64fdb5e",
+    "fizikal-server/frontend/brand/icon-256.png": "5b61e24144292bf756305a1c173b226aba2000fc68474522d0cd3e9c20a46eb2",
+    "fizikal-server/frontend/brand/icon-192.png": "3c039332a231fafce178015a9825668584f7a413c9526426e0358d0f540b5ae9",
+    "fizikal-server/frontend/brand/icon-180.png": "d387ef2f24f791db8817db02f4f22065a0cfa33beda424e0ad879b0ecfa897b6",
+    "fizikal-server/frontend/brand/icon-64.png": "fad02b744e58f137da35ea47fe9a3cc405791a7dd453808eeb66405dd6379f51",
+    "fizikal-server/frontend/brand/icon-128.png": "a60f41f4d7f01870e3bfb46a1cd75f993c597d78d6e29a00bd436c284c405abd",
+    "fizikal-server/frontend/brand/icon-32.png": "e4bea33321cfbc81acd963058b4f9858c4cb93b871da8f019e0368f395f3621e",
+    "fizikal-server/frontend/brand/icon-512.png": "6416f49fbbd7a4f71d53a76f71bd8e82d98f1e20ce160ef5ad44d487b64fdb5e",
+    "fizikal-server/frontend/brand/favicon.ico": "38e524449fe1e89ad1625af1b84aacc098a561fe1fb6ea3302f26d2846114541"
+  }
+}

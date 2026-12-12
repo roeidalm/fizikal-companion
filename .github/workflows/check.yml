@@ -1,0 +1,88 @@
+name: Checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  publication:
+    name: Secrets, PII and source parity
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Audit files and full history
+        run: |
+          python3 scripts/audit_publication.py --output .local/privacy.json
+          python3 scripts/check_port.py
+          python3 scripts/sync_ha_frontend.py --check
+      - name: Install verified Gitleaks binary
+        env:
+          GITLEAKS_VERSION: 8.30.1
+          GITLEAKS_SHA256: 551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb
+        run: |
+          archive="gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz"
+          curl --fail --silent --show-error --location \
+            "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/${archive}" -o "$RUNNER_TEMP/$archive"
+          printf '%s  %s\n' "$GITLEAKS_SHA256" "$RUNNER_TEMP/$archive" | sha256sum --check --status
+          tar -xzf "$RUNNER_TEMP/$archive" -C "$RUNNER_TEMP" gitleaks
+      - name: Scan files and history
+        run: |
+          "$RUNNER_TEMP/gitleaks" dir . --redact --no-banner --report-format json --report-path .local/gitleaks-files.json
+          "$RUNNER_TEMP/gitleaks" git . --redact --no-banner --log-opts=--all --report-format json --report-path .local/gitleaks-history.json
+  application:
+    strategy:
+      matrix:
+        runner: [ubuntu-24.04, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.15'
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+      - run: python -m pip install --require-hashes -r fizikal-server/requirements-test.lock
+      - run: sudo apt-get update && sudo apt-get install -y age
+      - run: PYTHONPATH=fizikal-server:. python -m pytest -c fizikal-server/pytest.ini fizikal-server/tests tests --ignore=tests/ha -q
+      - run: npm test
+      - run: python scripts/check_port.py
+      - run: python scripts/sync_ha_frontend.py --check
+      - run: python scripts/audit_publication.py --no-history --output .local/ci-privacy.json
+      - run: docker build --target test -f fizikal-server/Dockerfile -t fizikal-test .
+      - run: docker build --target runtime -f fizikal-server/Dockerfile -t fizikal-runtime .
+      - run: docker compose -f deploy/docker-compose.release.yml config --quiet
+      - name: Exercise complete container and restart persistence
+        run: |
+          docker volume create companion-check-data
+          docker run --detach --name companion-check --network none --read-only \
+            --cap-drop ALL --security-opt no-new-privileges --tmpfs /tmp \
+            --mount source=companion-check-data,target=/data fizikal-runtime
+          docker exec -i companion-check python - < scripts/container_smoke.py
+          docker restart companion-check
+          docker exec -i companion-check python - --resume < scripts/container_smoke.py
+      - name: Clean test container
+        if: always()
+        run: |
+          docker rm --force companion-check 2>/dev/null || true
+          docker volume rm companion-check-data 2>/dev/null || true
+  home-assistant:
+    runs-on: ubuntu-24.04-arm
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Run original integration regressions in Home Assistant
+        run: >-
+          docker run --rm --entrypoint python
+          -v "$GITHUB_WORKSPACE:/work:ro" -w /work
+          ghcr.io/home-assistant/home-assistant:2026.8.3@sha256:170ad94fcbfa593dde0773a6891030fb5817e45947abf8d587c25b01203933d3
+          -m unittest discover -s tests/ha -v

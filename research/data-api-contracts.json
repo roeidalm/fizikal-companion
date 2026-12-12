@@ -1,0 +1,410 @@
+{
+  "schema_version": 1,
+  "analysis_kind": "offline-static-dart-snapshot",
+  "target_sha256": "1ae941d0820cca925a8ea10c57def682b921721afe638fc57a2b904ea23e96fe",
+  "tool": {
+    "name": "dae",
+    "version_output": "dae v0.1.17",
+    "sha256": "e43af191203472d1d1877083026b13df8f7cd1d8bc2430033ac60d0cf70fc449",
+    "source": "https://github.com/ejfkdev/dae"
+  },
+  "request_contracts": [
+    {
+      "operation": "schedule",
+      "method": "GET",
+      "path": "/classes/schedule/viewwithreplacements",
+      "effect": "read",
+      "query_keys": [
+        "date"
+      ],
+      "body_map_keys": [],
+      "optional_keys": [],
+      "library": "fizikal$providers$classes_provider",
+      "function": "ClassesProvider_getScheduleClasses",
+      "entry": "0x1d2744",
+      "authority": "static-decompilation-and-manual-value-flow-review",
+      "runtime_verified": false
+    },
+    {
+      "operation": "upcoming",
+      "method": "GET",
+      "path": "/classes/upcoming/search",
+      "effect": "read",
+      "query_keys": [
+        "pageNum",
+        "pageSize",
+        "sortDirection",
+        "includeGroups",
+        "onlyTotalCount"
+      ],
+      "body_map_keys": [],
+      "optional_keys": [],
+      "library": "fizikal$providers$classes_provider",
+      "function": "ClassesProvider_getUpcomingClasses",
+      "entry": "0x1cfdd8",
+      "authority": "static-decompilation-and-manual-value-flow-review",
+      "runtime_verified": false
+    },
+    {
+      "operation": "favorites",
+      "method": "GET",
+      "path": "/classes/favorites/view",
+      "effect": "read",
+      "query_keys": [],
+      "body_map_keys": [],
+      "optional_keys": [],
+      "library": "fizikal$providers$classes_provider",
+      "function": "ClassesProvider_getFavoriteClasses",
+      "entry": "0x1d1f58",
+      "authority": "static-decompilation-and-manual-value-flow-review",
+      "runtime_verified": false
+    },
+    {
+      "operation": "filters",
+      "method": "GET",
+      "path": "/classes/schedule/filter",
+      "effect": "read",
+      "query_keys": [],
+      "body_map_keys": [],
+      "optional_keys": [],
+      "library": "fizikal$providers$classes_provider",
+      "function": "ClassesProvider_getFilterOptions",
+      "entry": "0x1d33d8",
+      "authority": "static-decompilation-and-manual-value-flow-review",
+      "runtime_verified": false
+    },
+    {
+      "operation": "details",
+      "method": "GET",
+      "path": "/classes/details",
+      "effect": "read",
+      "query_keys": [
+        "id",
+        "date"
+      ],
+      "body_map_keys": [],
+      "optional_keys": [],
+      "library": "fizikal$providers$classes_provider",
+      "function": "ClassesProvider_getClassDetails",
+      "entry": "0x20dae0",
+      "authority": "static-decompilation-and-manual-value-flow-review",
+      "runtime_verified": false
+    },
+    {
+      "operation": "memberships",
+      "method": "GET",
+      "path": "/purchases/search",
+      "effect": "read",
+      "query_keys": [],
+      "body_map_keys": [],
+      "optional_keys": [],
+      "library": "fizikal$providers$purchases_provider",
+      "function": "PurchasesProvider_getPurchases",
+      "entry": "0x238c8c",
+      "authority": "static-decompilation-and-manual-value-flow-review",
+      "runtime_verified": false
+    },
+    {
+      "operation": "seats",
+      "method": "GET",
+      "path": "/classes/registration/seatsform",
+      "effect": "read",
+      "query_keys": [
+        "classId",
+        "classDate"
+      ],
+      "body_map_keys": [],
+      "optional_keys": [],
+      "library": "fizikal$providers$classes_provider",
+      "function": "ClassesProvider_getSeatForm",
+      "entry": "0x34bc2c",
+      "authority": "static-decompilation-and-manual-value-flow-review",
+      "runtime_verified": false
+    },
+    {
+      "operation": "tickets",
+      "method": "GET",
+      "path": "/classes/registration/multiticketsform",
+      "effect": "read",
+      "query_keys": [
+        "classId",
+        "classDate"
+      ],
+      "body_map_keys": [],
+      "optional_keys": [],
+      "library": "fizikal$providers$classes_provider",
+      "function": "ClassesProvider_getMultiticketsForm",
+      "entry": "0x3d1c80",
+      "authority": "static-decompilation-and-manual-value-flow-review",
+      "runtime_verified": false
+    },
+    {
+      "operation": "register",
+      "method": "GET",
+      "path": "/classes/registration/add",
+      "effect": "mutation",
+      "query_keys": [
+        "contractId",
+        "purchaseId",
+        "classId",
+        "classDate",
+        "seatId"
+      ],
+      "body_map_keys": [],
+      "optional_keys": [
+        "seatId"
+      ],
+      "library": "fizikal$providers$classes_provider",
+      "function": "ClassesProvider_addRegistration_2",
+      "entry": "0x35263c",
+      "authority": "static-decompilation-and-manual-value-flow-review",
+      "runtime_verified": false
+    },
+    {
+      "operation": "cancel_registration",
+      "method": "POST",
+      "path": "/classes/registration/remove",
+      "effect": "mutation",
+      "query_keys": [],
+      "body_map_keys": [
+        "id"
+      ],
+      "optional_keys": [],
+      "library": "fizikal$providers$classes_provider",
+      "function": "ClassesProvider_removeRegistration",
+      "entry": "0x32dd38",
+      "authority": "static-decompilation-and-manual-value-flow-review",
+      "runtime_verified": false
+    },
+    {
+      "operation": "join_waitlist",
+      "method": "GET",
+      "path": "/classes/waitinglist/add",
+      "effect": "mutation",
+      "query_keys": [
+        "classId",
+        "classDate"
+      ],
+      "body_map_keys": [],
+      "optional_keys": [],
+      "library": "fizikal$providers$classes_provider",
+      "function": "ClassesProvider_addToWaitingList",
+      "entry": "0x3cf144",
+      "authority": "static-decompilation-and-manual-value-flow-review",
+      "runtime_verified": false
+    },
+    {
+      "operation": "leave_waitlist",
+      "method": "POST",
+      "path": "/classes/waitinglist/remove",
+      "effect": "mutation",
+      "query_keys": [],
+      "body_map_keys": [
+        "classId",
+        "classDate"
+      ],
+      "optional_keys": [],
+      "library": "fizikal$providers$classes_provider",
+      "function": "ClassesProvider_removeWaitingList",
+      "entry": "0x3cea10",
+      "authority": "static-decompilation-and-manual-value-flow-review",
+      "runtime_verified": false
+    },
+    {
+      "operation": "register_multiple",
+      "method": "POST",
+      "path": "/classes/registration/multiticketadd",
+      "effect": "mutation",
+      "query_keys": [],
+      "body_map_keys": [
+        "contractId",
+        "purchaseId",
+        "classId",
+        "classDate",
+        "entriesAmount"
+      ],
+      "optional_keys": [],
+      "library": "fizikal$providers$classes_provider",
+      "function": "ClassesProvider_multiticketAdd",
+      "entry": "0x32e768",
+      "authority": "static-decompilation-and-manual-value-flow-review",
+      "runtime_verified": false
+    }
+  ],
+  "model_projections": [
+    {
+      "model": "class",
+      "library": "fizikal$models$classes$class_model",
+      "function": "ClassModel_anon_closure",
+      "entry": "0x1d06c4",
+      "observed_keys": [
+        "id",
+        "day",
+        "date",
+        "startTime",
+        "description",
+        "instructorId",
+        "instructorName",
+        "maxParticipants",
+        "totalParticipants",
+        "seatName",
+        "groupsIds",
+        "dayPartId",
+        "levelName",
+        "levelId",
+        "isFavorite",
+        "action",
+        "customerStatusId",
+        "liveShowUrl",
+        "liveShowEntryDateTime",
+        "dateRequest",
+        "isSeatsSelectionAvailable",
+        "registrationId",
+        "contractId",
+        "purchaseId",
+        "reminderId",
+        "locationName",
+        "endTime",
+        "reminderInfo",
+        "customerWaitingListPosition",
+        "showParticipants",
+        "multipleRegistration",
+        "class",
+        "registrationStart",
+        "serverDateTime",
+        "lastSeatsWarning"
+      ]
+    },
+    {
+      "model": "details",
+      "library": "fizikal$models$classes$class_details_model",
+      "function": "ClassDetailsModel_fromJson",
+      "entry": "0x20deac",
+      "observed_keys": [
+        "class",
+        "dateRequest",
+        "imageUrl",
+        "image",
+        "description",
+        "duration",
+        "requiredEquipments",
+        "participants",
+        "serverDateTime"
+      ]
+    },
+    {
+      "model": "membership",
+      "library": "fizikal$models$purchases$purchase_model",
+      "function": "PurchasesModel_anon_closure",
+      "entry": "0x2394e4",
+      "observed_keys": [
+        "title",
+        "description",
+        "startContractDate",
+        "endContractDate",
+        "entries",
+        "entriesLeft",
+        "price",
+        "statusId",
+        "statusDescription",
+        "contractId",
+        "purchaseId",
+        "actions",
+        "actionQR"
+      ]
+    },
+    {
+      "model": "seats",
+      "library": "fizikal$models$classes$class_seats_model",
+      "function": "ClassSeatsModel_fromJson",
+      "entry": "0x34bf64",
+      "observed_keys": [
+        "imageUrl",
+        "image",
+        "seatsList"
+      ]
+    },
+    {
+      "model": "seat",
+      "library": "fizikal$models$classes$class_seats_model",
+      "function": "SeatModel_anon_closure",
+      "entry": "0x34c16c",
+      "observed_keys": [
+        "id",
+        "name",
+        "isAvailable"
+      ]
+    },
+    {
+      "model": "tickets",
+      "library": "fizikal$models$classes$registration_multiticket_model",
+      "function": "RegistrationMultiticketFormModel_fromJson",
+      "entry": "0x3d1fe0",
+      "observed_keys": [
+        "list",
+        "List",
+        "noResultText",
+        "NoResultText"
+      ]
+    },
+    {
+      "model": "ticket",
+      "library": "fizikal$models$classes$registration_multiticket_model",
+      "function": "RegistrationMultiticketItemModel_anon_closure",
+      "entry": "0x3d22e0",
+      "observed_keys": [
+        "name",
+        "Name",
+        "contractId",
+        "ContractId",
+        "purchaseId",
+        "PurchaseId",
+        "entries",
+        "Entries",
+        "leftEntries",
+        "LeftEntries"
+      ]
+    }
+  ],
+  "identity_findings": {
+    "occurrence": [
+      "id",
+      "dateRequest"
+    ],
+    "membership": [
+      "contractId",
+      "purchaseId"
+    ],
+    "cancellation_id": "ClassModel.registrationId, slot 0xb7, sent as string under body key id"
+  },
+  "body_encoding": {
+    "candidate": "application/json",
+    "confidence": "inferred",
+    "basis": "Provider passes maps; recovered Dio interceptor defaults to application/json.",
+    "runtime_verified": false,
+    "map_value_types_reviewed": {
+      "cancel_registration": {
+        "id": "string"
+      },
+      "leave_waitlist": {
+        "classId": "string",
+        "classDate": "string"
+      },
+      "register_multiple": {
+        "contractId": "integer",
+        "purchaseId": "integer",
+        "classId": "integer",
+        "classDate": "string",
+        "entriesAmount": "integer"
+      }
+    }
+  },
+  "limitations": [
+    "Reconstructed pseudocode is not original source or a captured API response.",
+    "No authenticated account, OTP, SMS, API request or mutation was executed.",
+    "Indirect calls remain unresolved; SDK profile is not an exact SDK patch identity.",
+    "Date wire format, timezone, status/action semantics and server eligibility rules remain unverified.",
+    "Upcoming is not established to mean confirmed bookings, nor to list all account registrations.",
+    "Supported server credentials, network access and POST encoding need vendor/runtime validation."
+  ]
+}

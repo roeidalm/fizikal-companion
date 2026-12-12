@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-12",
+  "source_revision": "cdde74e5c6c9867f750c995a72935e0341fe2c12",
+  "application": {
+    "inherited_unchanged_files": 183,
+    "inherited_routes": 86,
+    "python_tests_passed": 590,
+    "javascript_tests_passed": 114,
+    "home_assistant_tests_passed": 26,
+    "container_tests_passed": 532
+  },
+  "integration": {
+    "provider": "synthetic_demo_only",
+    "live_available": false,
+    "browser_scenario": "scripts/parity_browser.js",
+    "browser_javascript_errors": 0,
+    "mobile_horizontal_overflow": false,
+    "desktop_viewport": [
+      1440,
+      1000
+    ],
+    "mobile_viewport": [
+      390,
+      844
+    ]
+  },
+  "deployment": {
+    "local_platform": "linux/arm64",
+    "runtime_container": "read-only root filesystem, uid 65534, all capabilities dropped, fresh tmpfs data",
+    "ci_platforms": [
+      "linux/amd64",
+      "linux/arm64"
+    ],
+    "github_actions": "https://github.com/roeidalm/fizikal-companion/actions"
+  },
+  "publication": {
+    "current_files_scan": "passed",
+    "local_research_history": "retained locally; not for publication",
+    "target": "https://github.com/roeidalm/fizikal-companion"
+  },
+  "limits": [
+    "No authenticated Fizikal session or supported server access has been verified.",
+    "Native seats and multiple tickets are request contracts, not verified live UI flows.",
+    "No external notifications or calendar writes were performed.",
+    "The original Arbox checkout was read-only."
+  ],
+  "state_transfer": {
+    "encryption": "age CLI (local checks: v1.4.0)",
+    "checks_passed": 10,
+    "application_restart_after_restore": true,
+    "sqlite_wal_preserved": true,
+    "running_server_refused": true,
+    "existing_destination_not_overwritten": true,
+    "native_app_auth_exported": false,
+    "provider_auth_supported_by_archive": "synthetic demo only"
+  },
+  "scope": "Local pre-publication validation; live release results are published in GitHub Actions",
+  "container_smoke": {
+    "fresh_volume": true,
+    "restart_persistence": true,
+    "clubs": 2,
+    "pages_and_assets": 9,
+    "booking_cancel_waitlist_journal_calendar": true
+  }
+}

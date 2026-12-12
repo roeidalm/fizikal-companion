@@ -1,0 +1,205 @@
+{
+  "schema_version": 2,
+  "analysis_kind": "static-dart-snapshot-and-direct-calls",
+  "target_sha256": "1ae941d0820cca925a8ea10c57def682b921721afe638fc57a2b904ea23e96fe",
+  "tool": {
+    "name": "dae",
+    "version_output": "dae v0.1.17",
+    "sha256": "e43af191203472d1d1877083026b13df8f7cd1d8bc2430033ac60d0cf70fc449",
+    "source": "https://github.com/ejfkdev/dae"
+  },
+  "snapshot_info": {
+    "container": "macho",
+    "features": "product no-code_comments no-dwarf_stack_traces_mode dedup_instructions no-tsan no-msan arm64 ios no-compressed-pointers",
+    "arch": "arm64",
+    "sdk": "dart/3.8.3",
+    "sdk status": "verified",
+    "snapshot": "vm+iso",
+    "instructions base": "0xe740",
+    "instructions table entries": "28080",
+    "libraries": "1251",
+    "classes": "4214",
+    "functions (disassembled + no address)": "24955",
+    "strings": "40940",
+    "VM/ISO objects": "1173 / 176830",
+    "warnings": "0"
+  },
+  "decoded_api_base": "https://api.fizikal.co.il/app/v1",
+  "raw_ascii_api_candidate_is_authoritative": false,
+  "decoded_language_path": "/login/languages",
+  "request_candidates": [
+    {
+      "operation": "start_authentication",
+      "path": "/login/Authentication",
+      "method": "GET",
+      "query_parameter_names": [
+        "OrganizationId",
+        "companyId",
+        "branchId",
+        "sourceId",
+        "authenticationTypeId",
+        "value"
+      ],
+      "function": "AuthProvider_authentication",
+      "authority": "static-decompilation",
+      "runtime_verified": false
+    },
+    {
+      "operation": "verify_otp",
+      "path": "/login/Verification",
+      "method": "GET",
+      "query_parameter_names": [
+        "verificationCode",
+        "OrganizationId",
+        "companyId",
+        "branchId",
+        "sourceId",
+        "authenticationTypeId",
+        "value"
+      ],
+      "function": "AuthProvider_verification",
+      "authority": "static-decompilation",
+      "runtime_verified": false
+    },
+    {
+      "operation": "resend_verification",
+      "path": "/login/Resending",
+      "method": "GET",
+      "query_parameter_names": [
+        "OrganizationId",
+        "companyId",
+        "branchId",
+        "sourceId",
+        "authenticationTypeId",
+        "value"
+      ],
+      "function": "AuthProvider_resendVerification",
+      "authority": "static-decompilation",
+      "runtime_verified": false
+    },
+    {
+      "operation": "refresh_session",
+      "path": "/login/Token",
+      "method": "POST",
+      "query_parameter_names": [],
+      "function": "Api_refreshToken",
+      "authority": "static-decompilation",
+      "runtime_verified": false
+    },
+    {
+      "operation": "profile",
+      "path": "/customer/personalDetails/view",
+      "method": "GET",
+      "query_parameter_names": [],
+      "function": "AuthProvider_getUserDetails",
+      "authority": "static-decompilation",
+      "runtime_verified": false
+    }
+  ],
+  "direct_call_observations": {
+    "challenge_ui_callers": [
+      {
+        "site": "0x3154a0",
+        "caller_entry": "0x315400",
+        "caller": "fizikal$login_page$login_page._LoginPageState._anon_closure",
+        "callee_entry": "0x315724",
+        "callee": "fizikal$components$recaptcha_widget.RecaptchaDialog.show"
+      }
+    ],
+    "failure_tracker_callers": [
+      {
+        "site": "0x2ec698",
+        "caller_entry": "0x2ec4e8",
+        "caller": "fizikal$providers$auth_provider.AuthProvider.authentication",
+        "callee_entry": "0x2ec960",
+        "callee": "fizikal$providers$auth_provider.AuthProvider._trackFailedAttempt"
+      },
+      {
+        "site": "0x2ec8b4",
+        "caller_entry": "0x2ec4e8",
+        "caller": "fizikal$providers$auth_provider.AuthProvider.authentication",
+        "callee_entry": "0x2ec960",
+        "callee": "fizikal$providers$auth_provider.AuthProvider._trackFailedAttempt"
+      },
+      {
+        "site": "0x317e44",
+        "caller_entry": "0x317870",
+        "caller": "fizikal$providers$auth_provider.AuthProvider.verification",
+        "callee_entry": "0x2ec960",
+        "callee": "fizikal$providers$auth_provider.AuthProvider._trackFailedAttempt"
+      },
+      {
+        "site": "0x317ef8",
+        "caller_entry": "0x317870",
+        "caller": "fizikal$providers$auth_provider.AuthProvider.verification",
+        "callee_entry": "0x2ec960",
+        "callee": "fizikal$providers$auth_provider.AuthProvider._trackFailedAttempt"
+      }
+    ],
+    "failure_state_callers": [
+      {
+        "site": "0x2ec9e8",
+        "caller_entry": "0x2ec960",
+        "caller": "fizikal$providers$auth_provider.AuthProvider._trackFailedAttempt",
+        "callee_entry": "0x2eca0c",
+        "callee": "fizikal$providers$global_verification_provider.GlobalVerificationProvider.addFailedAttempt"
+      }
+    ],
+    "attestation_configuration_callers": [
+      {
+        "site": "0x21b0bc",
+        "caller_entry": "0x21adfc",
+        "caller": "fizikal$login_page$login_page._LoginPageState.getCompanyBranchInfo",
+        "callee_entry": "0x22267c",
+        "callee": "fizikal$api$api.Api.setCheckAppAttestation"
+      },
+      {
+        "site": "0x2ea138",
+        "caller_entry": "0x2e9d4c",
+        "caller": "fizikal$providers$branch_provider.BranchProvider.getAboutBranch",
+        "callee_entry": "0x22267c",
+        "callee": "fizikal$api$api.Api.setCheckAppAttestation"
+      }
+    ],
+    "verification_reset_callers": [
+      {
+        "site": "0x317a50",
+        "caller_entry": "0x317870",
+        "caller": "fizikal$providers$auth_provider.AuthProvider.verification",
+        "callee_entry": "0x317f44",
+        "callee": "fizikal$providers$global_verification_provider.GlobalVerificationProvider.resetAllAttempts"
+      }
+    ]
+  },
+  "transport_observations": {
+    "authority": "static-decompilation-and-value-flow-review",
+    "interceptor_entry": "0x5f8b90",
+    "header_names_seen": [
+      "authorization",
+      "Version",
+      "Language",
+      "DeviceId",
+      "X-Firebase-AppCheck"
+    ],
+    "authorization_scheme_seen": "Bearer",
+    "device_metadata_api": "DeviceInfoPlugin.iosInfo",
+    "device_id_source_key": "identifierForVendor",
+    "device_mapping_review": "fromMap stores identifierForVendor at 0x17; setDeviceId reads 0x17 and the interceptor reads that static value",
+    "apple_attestation_provider_name": "appAttest",
+    "client_non_auth_path_fragments": [
+      "login/companyBranchInfo",
+      "login/Authentication",
+      "login/Resending",
+      "login/Verification"
+    ],
+    "server_enforcement_verified": false,
+    "vendor_server_integration_status": "not_confirmed"
+  },
+  "limitations": [
+    "This is reconstructed pseudocode and metadata, not original source or observed server behavior.",
+    "The matching SDK profile does not uniquely establish an SDK patch release.",
+    "Direct-call coverage is partial; indirect calls remain unresolved.",
+    "No app execution, authentication, OTP, or network request is performed by this script.",
+    "A client-side challenge flow does not establish server-side enforcement or all challenge triggers."
+  ]
+}

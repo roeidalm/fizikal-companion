@@ -1,0 +1,10 @@
+{
+  "title": "Error 1010: Access denied",
+  "status": 403,
+  "detail": "The site owner has blocked access based on your browser's signature.",
+  "error_code": 1010,
+  "error_name": "browser_signature_banned",
+  "cloudflare_error": true,
+  "retryable": false,
+  "owner_action_required": true
+}

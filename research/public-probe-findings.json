@@ -1,0 +1,16 @@
+{
+  "observed_date": "2026-12-11",
+  "request": {
+    "method": "GET",
+    "url": "https://api.fizikal.co.il/app/v1/login/languages",
+    "has_credentials": false
+  },
+  "response": {
+    "status": 403,
+    "error_code": 1010,
+    "error_name": "browser_signature_banned",
+    "cloudflare_error": true,
+    "retryable": false
+  },
+  "interpretation": "Edge access denial; no successful application response; no retries performed."
+}

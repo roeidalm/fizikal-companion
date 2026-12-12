@@ -1,0 +1,1542 @@
+{
+  "source_repository": "https://github.com/roeidalm/arbox-companion",
+  "source_revision": "cdde74e5c6c9867f750c995a72935e0341fe2c12",
+  "transforms": "scripts/port_arbox.py:transform",
+  "excluded": [
+    "arbox-server/app/arbox_client.py"
+  ],
+  "files": [
+    {
+      "source": "arbox-server/.dockerignore",
+      "target": "fizikal-server/.dockerignore",
+      "source_sha256": "6bb579b9d3872d2d96a99dcdee8d40cc7b7e3d1e9e0b6c994565823fed6d1f6c",
+      "ported_sha256": "6bb579b9d3872d2d96a99dcdee8d40cc7b7e3d1e9e0b6c994565823fed6d1f6c"
+    },
+    {
+      "source": "arbox-server/Dockerfile",
+      "target": "fizikal-server/Dockerfile",
+      "source_sha256": "5c049f1f393a892343ad8715717a475e40944f9ae0d2b833035956017a021049",
+      "ported_sha256": "02b77f7938c30608e53d8452a5de677a23637013e5c748b7aaef30ad2b6a59c8"
+    },
+    {
+      "source": "arbox-server/GOOGLE_CALENDAR.md",
+      "target": "fizikal-server/GOOGLE_CALENDAR.md",
+      "source_sha256": "14397c1e706cbe1f1c55dc66f3b52314e513159faeed200bb8296720d226be9a",
+      "ported_sha256": "c0db8fb01381bdf73ec5d10dafd36c97028b3f7212b5f9d26656dcfebab2283e"
+    },
+    {
+      "source": "arbox-server/app/__init__.py",
+      "target": "fizikal-server/app/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ported_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "arbox-server/app/api.py",
+      "target": "fizikal-server/app/api.py",
+      "source_sha256": "1edca4ec2a67558cb1e0d7d34534ee46063843024f7036409f2d59ae5f2f0b3d",
+      "ported_sha256": "230c8026588aeaafa4147caa1eb2b8c2f9895f8dbcdd356b725c3e0dcefb9407"
+    },
+    {
+      "source": "arbox-server/app/attendees.py",
+      "target": "fizikal-server/app/attendees.py",
+      "source_sha256": "0f4321f7999d5822fe0abae866e7ee45313af891cf872dbd471bb784f0e9bd45",
+      "ported_sha256": "2a225f2ee433025b72ad0b12a4e7017059031c8d9a27677d47bc14b1280ca4c2"
+    },
+    {
+      "source": "arbox-server/app/balance_reminder.py",
+      "target": "fizikal-server/app/balance_reminder.py",
+      "source_sha256": "72631e5603afa111d689be183e9a87f1e45381b9fda05d4a0f4c80071ae7567b",
+      "ported_sha256": "72631e5603afa111d689be183e9a87f1e45381b9fda05d4a0f4c80071ae7567b"
+    },
+    {
+      "source": "arbox-server/app/build_info.py",
+      "target": "fizikal-server/app/build_info.py",
+      "source_sha256": "97f3aca5305ec7366666e6c9836031d4480ed26331ead18abee0fc60e5a8bffd",
+      "ported_sha256": "97f3aca5305ec7366666e6c9836031d4480ed26331ead18abee0fc60e5a8bffd"
+    },
+    {
+      "source": "arbox-server/app/connections.py",
+      "target": "fizikal-server/app/connections.py",
+      "source_sha256": "0460c281f4b0ed12a4c4c1a2a6f74ac9ca5c5dbc7f6e9616d2acfebe4fd740eb",
+      "ported_sha256": "9f6cc5ae1d0815abc768630bb7a406aefdfb4024d9ae1cb4f8405d84ee954e9c"
+    },
+    {
+      "source": "arbox-server/app/discord_bot.py",
+      "target": "fizikal-server/app/discord_bot.py",
+      "source_sha256": "066b41a4cb119619c980e12af410d823e94a0739a8ad9241195e0346123c34a3",
+      "ported_sha256": "87de8a9455837f4ab374b0c2bb9c9f46b0ec04771cda5fd24a1a6d42a38f0110"
+    },
+    {
+      "source": "arbox-server/app/discord_notify.py",
+      "target": "fizikal-server/app/discord_notify.py",
+      "source_sha256": "999472f0aa75b4a386b3b50f9f6ed42f3c490e063122c981e3f157a773129a3f",
+      "ported_sha256": "bd8df3816e45d64cf1dd9a072119729540c576f26353d19c3e797615999fcca7"
+    },
+    {
+      "source": "arbox-server/app/exercises_catalog.json",
+      "target": "fizikal-server/app/exercises_catalog.json",
+      "source_sha256": "2054d879a3a6892d17ca717de61b02e2ca92649e32810ba24879720f21b44602",
+      "ported_sha256": "2054d879a3a6892d17ca717de61b02e2ca92649e32810ba24879720f21b44602"
+    },
+    {
+      "source": "arbox-server/app/external_cancellations.py",
+      "target": "fizikal-server/app/external_cancellations.py",
+      "source_sha256": "e787f8bd6cddcd12fe28b259833f7b40dba78e30fbcf5b6a43063c6b89789475",
+      "ported_sha256": "cadb7bfdbed71f1e0337a84bca393692522ff2cf5af7626fa10d95b7a3f67afc"
+    },
+    {
+      "source": "arbox-server/app/feedback_form.py",
+      "target": "fizikal-server/app/feedback_form.py",
+      "source_sha256": "cc28478bd10080726191c3fab2234b378a073643f2fcf12a77a5dbb8d11c6d33",
+      "ported_sha256": "091992a700bb7f6304cf1d438a1961d514bbef7d30c704c44fd370ee6c0aa34f"
+    },
+    {
+      "source": "arbox-server/app/google_calendar.py",
+      "target": "fizikal-server/app/google_calendar.py",
+      "source_sha256": "39726029af256893824977f9f04a9033c5ebf69a57b90a5500e97e9d50c2bcd2",
+      "ported_sha256": "85b76c0a2af2b84652bf267fbe2992c2297c708a92a8eefcc217f24999bf2868"
+    },
+    {
+      "source": "arbox-server/app/google_calendar_api.py",
+      "target": "fizikal-server/app/google_calendar_api.py",
+      "source_sha256": "77f8964f5ffb75b0ed562234d81d9d9e4e4e73e2dd5e9bc6b4ddd1ce9628dcd0",
+      "ported_sha256": "dd1af324d062ef9faa21913b9d449ed8668ace372dfc7c3d4b06b59fa7036ca5"
+    },
+    {
+      "source": "arbox-server/app/ical.py",
+      "target": "fizikal-server/app/ical.py",
+      "source_sha256": "d2e151a42df1de5d6fcec39ca5f196b7d04d3749b0face184461388305250ecf",
+      "ported_sha256": "f1a8d8549faaffaf0ce8b96559ce9dbf8f5d0a75487e3bc4a59987abf155be31"
+    },
+    {
+      "source": "arbox-server/app/journal.py",
+      "target": "fizikal-server/app/journal.py",
+      "source_sha256": "2821b9c1af9a17b076445a30f1cdb2abd42174ffbaaa1b6e3d54f8bce6e368b0",
+      "ported_sha256": "fc0496b5b3d4aafff2a034de4f36f3e83fd2eea6ce888adadaf02d1597701a5c"
+    },
+    {
+      "source": "arbox-server/app/journal_flow.py",
+      "target": "fizikal-server/app/journal_flow.py",
+      "source_sha256": "723d2b6bff15e9eb56187df0dc139a40afef5567ccc274c2e2858895e72329ec",
+      "ported_sha256": "723d2b6bff15e9eb56187df0dc139a40afef5567ccc274c2e2858895e72329ec"
+    },
+    {
+      "source": "arbox-server/app/journal_preview.py",
+      "target": "fizikal-server/app/journal_preview.py",
+      "source_sha256": "1192b1bf9c0a3aeeeee55d935bd70899292f07cc7fe4a400bfa0b165bbeddf5f",
+      "ported_sha256": "1192b1bf9c0a3aeeeee55d935bd70899292f07cc7fe4a400bfa0b165bbeddf5f"
+    },
+    {
+      "source": "arbox-server/app/main.py",
+      "target": "fizikal-server/app/main.py",
+      "source_sha256": "6b7e835cfe89328b496fc12c3d56e02e89e44221e08e7f23da997bc491780ee3",
+      "ported_sha256": "04b41f7d41224adcf7ce0d2153bb8cd0b51b4c753d12059558b4b99676a63964"
+    },
+    {
+      "source": "arbox-server/app/membership_policy.py",
+      "target": "fizikal-server/app/membership_policy.py",
+      "source_sha256": "d6137da6553dae28aae043b8bcf8a95a94a1b060c2db721c309de36efff6bc1f",
+      "ported_sha256": "a45728234284ba045b52fd0cd41ab9a72f0a2a82f5d8dfd87f8e2dfa2a7f2ce0"
+    },
+    {
+      "source": "arbox-server/app/notification_context.py",
+      "target": "fizikal-server/app/notification_context.py",
+      "source_sha256": "b25a08575b995368313f1773b808a14e9467c8dad4dcc8b22c752f2cc859b868",
+      "ported_sha256": "b25a08575b995368313f1773b808a14e9467c8dad4dcc8b22c752f2cc859b868"
+    },
+    {
+      "source": "arbox-server/app/notification_health.py",
+      "target": "fizikal-server/app/notification_health.py",
+      "source_sha256": "d79841dd8218dc33bac89a5ace02d99bd863134e1e0971e355553e9326c88b2a",
+      "ported_sha256": "8e7b61d47992f007da97e4d821b7dc326daca1191c65197f981b6b752a79a4bf"
+    },
+    {
+      "source": "arbox-server/app/notification_reply.py",
+      "target": "fizikal-server/app/notification_reply.py",
+      "source_sha256": "992682310ebca2fd5274a37f139b464fcfd6cf6e39b98ab6fef870888d40bdc2",
+      "ported_sha256": "992682310ebca2fd5274a37f139b464fcfd6cf6e39b98ab6fef870888d40bdc2"
+    },
+    {
+      "source": "arbox-server/app/notify.py",
+      "target": "fizikal-server/app/notify.py",
+      "source_sha256": "2ab94261bcd751d8ddcfa0526125546b9445077aae4bf812638cc9fb3ebea13a",
+      "ported_sha256": "a272b2e4b499b817da65779fb3d43b041e257a1a931bd980c9caa943a386d75e"
+    },
+    {
+      "source": "arbox-server/app/planning_actions.py",
+      "target": "fizikal-server/app/planning_actions.py",
+      "source_sha256": "0403c824d355a4d868761ba6fe6c69bdabed23891fb0a6eb6a3f451799094731",
+      "ported_sha256": "f2d249a2591f4434920a8b4e0ec4edc3d82dc3cdbc8e14ff7fdd72bd251e39d8"
+    },
+    {
+      "source": "arbox-server/app/planning_intent.py",
+      "target": "fizikal-server/app/planning_intent.py",
+      "source_sha256": "52db8a870d087bb94c979fdb81a95175571ad6ce8aac9562596084b0d7e1b630",
+      "ported_sha256": "f2c2d14776b6cccc88da3ae3cb279291b9026e9f36253b003d39dc114402ee9d"
+    },
+    {
+      "source": "arbox-server/app/quota_planner.py",
+      "target": "fizikal-server/app/quota_planner.py",
+      "source_sha256": "af580d75b79497dc7d0f58fc00fd33f888cf571d1d77c1f0d7d37eb8e02ab908",
+      "ported_sha256": "1020b5471bb9b96be48f776e1fc363e4300bb826503b1915db5d32fafb353a45"
+    },
+    {
+      "source": "arbox-server/app/rule_monitor.py",
+      "target": "fizikal-server/app/rule_monitor.py",
+      "source_sha256": "cbabdb315663fe18e7ab581c3a966691dc83ceccf6cb5b59a8488c9ac3da8201",
+      "ported_sha256": "cbabdb315663fe18e7ab581c3a966691dc83ceccf6cb5b59a8488c9ac3da8201"
+    },
+    {
+      "source": "arbox-server/app/rules.py",
+      "target": "fizikal-server/app/rules.py",
+      "source_sha256": "14e7015ad3591892f28198efa17e5681641a15d062f599dd0fa09d15c5e5e491",
+      "ported_sha256": "dff8258f026177f7eb0de248427e6808b5e89d5c0543d08a8630ee6b44324453"
+    },
+    {
+      "source": "arbox-server/app/settings.py",
+      "target": "fizikal-server/app/settings.py",
+      "source_sha256": "c42bab543b4002693ba85d192b58b9eb857c18065cd8ad70638950d151390a5f",
+      "ported_sha256": "f851e781444e68659c308e50ba82f09d1178ca27f39bf24e9df33582ae7238a8"
+    },
+    {
+      "source": "arbox-server/app/store.py",
+      "target": "fizikal-server/app/store.py",
+      "source_sha256": "00034ce8701596487c7aaa23acfd6531712b07184ed424a3f4efc639473802ab",
+      "ported_sha256": "999de0d1542b942664a766740c7a3825efcdef1603504828b3fb4186d85f524c"
+    },
+    {
+      "source": "arbox-server/app/studio_cancellations.py",
+      "target": "fizikal-server/app/studio_cancellations.py",
+      "source_sha256": "d8661e3f68e8d7da416bfd33441e8fa53cffc1a910c02f2b28291b8f60a92cb3",
+      "ported_sha256": "533f4abd06e8e5959cb69c1a87a36fc19c57f7d3d00de78014967867bb75b64a"
+    },
+    {
+      "source": "arbox-server/app/studio_context.py",
+      "target": "fizikal-server/app/studio_context.py",
+      "source_sha256": "7a37af822f3a0578240f71448f841e95f8cba47806bca94ee9cfc8bf1e2bd33a",
+      "ported_sha256": "ac77247bbdc8378810b7ff028e186c3214e2244f9402163ca7df1b1a039982e3"
+    },
+    {
+      "source": "arbox-server/app/studio_runtime.py",
+      "target": "fizikal-server/app/studio_runtime.py",
+      "source_sha256": "cb31d1ff72b2d4ff6bc50adad7b94540353c7076f7a3383e48b07ee7b0499b7b",
+      "ported_sha256": "cb31d1ff72b2d4ff6bc50adad7b94540353c7076f7a3383e48b07ee7b0499b7b"
+    },
+    {
+      "source": "arbox-server/app/sync.py",
+      "target": "fizikal-server/app/sync.py",
+      "source_sha256": "8649581b43a8f35513d5058fd2dc083c9bd202ebff048f629b082ce0aa078382",
+      "ported_sha256": "e42861348da044826f1fa68365cbd78e53531fd23669b1a7af561d0ae2d4a84f"
+    },
+    {
+      "source": "arbox-server/app/view_api.py",
+      "target": "fizikal-server/app/view_api.py",
+      "source_sha256": "0c6841e67a44b0197bf40ecb7deddb380196ced2ae44b7a3ee0b9eb2f6bdf8dd",
+      "ported_sha256": "1fc8cb36aa22001016319ac750128141801d3e9fbaeeda5aed012207b5a7abdb"
+    },
+    {
+      "source": "arbox-server/frontend/DISCORD.md",
+      "target": "fizikal-server/frontend/DISCORD.md",
+      "source_sha256": "27804141494c2abb6ce8ce826e0b90fa10b03f6aed0648c9a90826da3096be1c",
+      "ported_sha256": "07d267893dff9a094a720b6a1f807a40b4ee0bb04562c46dfd011327125f425e"
+    },
+    {
+      "source": "arbox-server/frontend/VIEW_API.md",
+      "target": "fizikal-server/frontend/VIEW_API.md",
+      "source_sha256": "c23d16c96e726279dc9156445a46fbd5cf2ca786c8d91c7b46eab55ae1a025e6",
+      "ported_sha256": "b9e1c0cac439cfa63cc051835c7ee08202f66c3d33ba2e75174e0a01e8b26505"
+    },
+    {
+      "source": "arbox-server/frontend/activity-period.js",
+      "target": "fizikal-server/frontend/activity-period.js",
+      "source_sha256": "9629829625bcc8f2817bf7b8f1b9377dc6338d9e24e92a2a8b00ce2e67e79b57",
+      "ported_sha256": "9629829625bcc8f2817bf7b8f1b9377dc6338d9e24e92a2a8b00ce2e67e79b57"
+    },
+    {
+      "source": "arbox-server/frontend/app.js",
+      "target": "fizikal-server/frontend/app.js",
+      "source_sha256": "1cf81fd8a68b325645a5b9fac2f734bf6d64a94219e05ed22a7bc89106707f36",
+      "ported_sha256": "24b1a797cc4b52050df233b5a86861124f82660218b457c325818613f9422adb"
+    },
+    {
+      "source": "arbox-server/frontend/attendees.css",
+      "target": "fizikal-server/frontend/attendees.css",
+      "source_sha256": "53de32de395f921b2658819cb645512e48ccfce109128bcbe2a2e9da05bf1bd1",
+      "ported_sha256": "53de32de395f921b2658819cb645512e48ccfce109128bcbe2a2e9da05bf1bd1"
+    },
+    {
+      "source": "arbox-server/frontend/attendees.js",
+      "target": "fizikal-server/frontend/attendees.js",
+      "source_sha256": "7a34137eac866ea82d9a7f118022f180ffe858cbe34369185ba6b02df4856e67",
+      "ported_sha256": "7d175cdd18162c87498db07fa292f0d04ff43bd25400b7651a2570ed371837e4"
+    },
+    {
+      "source": "arbox-server/frontend/brand/brand.css",
+      "target": "fizikal-server/frontend/brand/brand.css",
+      "source_sha256": "2038cf47a47d185a23911846122b3538ed9b08eb2ab09b2d72e26099d6a35867",
+      "ported_sha256": "a57a11000cd9fa1b5d8013551478657827a166188f881ef5b95efffd1fa78df6"
+    },
+    {
+      "source": "arbox-server/frontend/brand/favicon.ico",
+      "target": "fizikal-server/frontend/brand/favicon.ico",
+      "source_sha256": "38e524449fe1e89ad1625af1b84aacc098a561fe1fb6ea3302f26d2846114541",
+      "ported_sha256": "38e524449fe1e89ad1625af1b84aacc098a561fe1fb6ea3302f26d2846114541"
+    },
+    {
+      "source": "arbox-server/frontend/brand/icon-128.png",
+      "target": "fizikal-server/frontend/brand/icon-128.png",
+      "source_sha256": "a60f41f4d7f01870e3bfb46a1cd75f993c597d78d6e29a00bd436c284c405abd",
+      "ported_sha256": "a60f41f4d7f01870e3bfb46a1cd75f993c597d78d6e29a00bd436c284c405abd"
+    },
+    {
+      "source": "arbox-server/frontend/brand/icon-180.png",
+      "target": "fizikal-server/frontend/brand/icon-180.png",
+      "source_sha256": "d387ef2f24f791db8817db02f4f22065a0cfa33beda424e0ad879b0ecfa897b6",
+      "ported_sha256": "d387ef2f24f791db8817db02f4f22065a0cfa33beda424e0ad879b0ecfa897b6"
+    },
+    {
+      "source": "arbox-server/frontend/brand/icon-192.png",
+      "target": "fizikal-server/frontend/brand/icon-192.png",
+      "source_sha256": "3c039332a231fafce178015a9825668584f7a413c9526426e0358d0f540b5ae9",
+      "ported_sha256": "3c039332a231fafce178015a9825668584f7a413c9526426e0358d0f540b5ae9"
+    },
+    {
+      "source": "arbox-server/frontend/brand/icon-256.png",
+      "target": "fizikal-server/frontend/brand/icon-256.png",
+      "source_sha256": "5b61e24144292bf756305a1c173b226aba2000fc68474522d0cd3e9c20a46eb2",
+      "ported_sha256": "5b61e24144292bf756305a1c173b226aba2000fc68474522d0cd3e9c20a46eb2"
+    },
+    {
+      "source": "arbox-server/frontend/brand/icon-32.png",
+      "target": "fizikal-server/frontend/brand/icon-32.png",
+      "source_sha256": "e4bea33321cfbc81acd963058b4f9858c4cb93b871da8f019e0368f395f3621e",
+      "ported_sha256": "e4bea33321cfbc81acd963058b4f9858c4cb93b871da8f019e0368f395f3621e"
+    },
+    {
+      "source": "arbox-server/frontend/brand/icon-512.png",
+      "target": "fizikal-server/frontend/brand/icon-512.png",
+      "source_sha256": "6416f49fbbd7a4f71d53a76f71bd8e82d98f1e20ce160ef5ad44d487b64fdb5e",
+      "ported_sha256": "6416f49fbbd7a4f71d53a76f71bd8e82d98f1e20ce160ef5ad44d487b64fdb5e"
+    },
+    {
+      "source": "arbox-server/frontend/brand/icon-64.png",
+      "target": "fizikal-server/frontend/brand/icon-64.png",
+      "source_sha256": "fad02b744e58f137da35ea47fe9a3cc405791a7dd453808eeb66405dd6379f51",
+      "ported_sha256": "fad02b744e58f137da35ea47fe9a3cc405791a7dd453808eeb66405dd6379f51"
+    },
+    {
+      "source": "arbox-server/frontend/brand/icon.svg",
+      "target": "fizikal-server/frontend/brand/icon.svg",
+      "source_sha256": "a292e43c2f6f9c5e960231bcf802d2d0f301cd7a0c6897580fe4408af90ac37c",
+      "ported_sha256": "a292e43c2f6f9c5e960231bcf802d2d0f301cd7a0c6897580fe4408af90ac37c"
+    },
+    {
+      "source": "arbox-server/frontend/brand/manifest.webmanifest",
+      "target": "fizikal-server/frontend/brand/manifest.webmanifest",
+      "source_sha256": "f895e5c3649cd138cc48fc99d4935742785b4ce1e0ad26ec558a658e1a14a16f",
+      "ported_sha256": "9ea6597a9075f253bbbc5bd00cc49fd25f21e9442f7eb6607e002db21adb1634"
+    },
+    {
+      "source": "arbox-server/frontend/cancel-confirmation.js",
+      "target": "fizikal-server/frontend/cancel-confirmation.js",
+      "source_sha256": "c95376ea6c3e6721234a39c71498bbdb3dde9036da54894910e265aa621c042d",
+      "ported_sha256": "58e0576a9b124f83241dd972059d401eb5ff13b74c8e2b55a01cba3cc9db0991"
+    },
+    {
+      "source": "arbox-server/frontend/feedback-form.js",
+      "target": "fizikal-server/frontend/feedback-form.js",
+      "source_sha256": "b33a79910039519cfb9503110e36074c9834324df2a1cbce47b90d086aa64cac",
+      "ported_sha256": "dae448dba765471e8d5fc787e557c49b1b3ad99b8f3faf75260aeaeca4268e8d"
+    },
+    {
+      "source": "arbox-server/frontend/feedback.css",
+      "target": "fizikal-server/frontend/feedback.css",
+      "source_sha256": "95f7c181230453fdeb8ae7050b9a8c881c80fe65717bbffaba47a3108412aba4",
+      "ported_sha256": "95f7c181230453fdeb8ae7050b9a8c881c80fe65717bbffaba47a3108412aba4"
+    },
+    {
+      "source": "arbox-server/frontend/feedback.html",
+      "target": "fizikal-server/frontend/feedback.html",
+      "source_sha256": "ad263d5e0257e4f5c23b6f3f4119513f4fd9ed3c06cb4fa41272e596f828828c",
+      "ported_sha256": "accba4fdd20182e81c0e413b021769e7109cb1631e47f52f37d82143d805701c"
+    },
+    {
+      "source": "arbox-server/frontend/feedback.js",
+      "target": "fizikal-server/frontend/feedback.js",
+      "source_sha256": "873ca1a28c62afe36a550b14cb34314d0d5d9f0c485be553ddaf881a54c833a5",
+      "ported_sha256": "873ca1a28c62afe36a550b14cb34314d0d5d9f0c485be553ddaf881a54c833a5"
+    },
+    {
+      "source": "arbox-server/frontend/filter-picker.js",
+      "target": "fizikal-server/frontend/filter-picker.js",
+      "source_sha256": "77e01f33f054e3243475ae7e2e78c4fe72a52421daacabdaae1f3418a9b3e516",
+      "ported_sha256": "77e01f33f054e3243475ae7e2e78c4fe72a52421daacabdaae1f3418a9b3e516"
+    },
+    {
+      "source": "arbox-server/frontend/google-calendar.css",
+      "target": "fizikal-server/frontend/google-calendar.css",
+      "source_sha256": "f690dc82dd9dd4b115bbd072d38588040822188fff6f82d85d437952d747bb9d",
+      "ported_sha256": "f690dc82dd9dd4b115bbd072d38588040822188fff6f82d85d437952d747bb9d"
+    },
+    {
+      "source": "arbox-server/frontend/google-calendar.js",
+      "target": "fizikal-server/frontend/google-calendar.js",
+      "source_sha256": "af5b8e461d9b4bcddda76e177035e48dd2bcba15a824e9bec1cbc6ff0d0bbc1d",
+      "ported_sha256": "2315c940a71c43c689604a942668fe33ffc1f0d488726f049a7cf68bafb5105e"
+    },
+    {
+      "source": "arbox-server/frontend/google-privacy.html",
+      "target": "fizikal-server/frontend/google-privacy.html",
+      "source_sha256": "c3c4965e08d415fb0f672fa8d1812e666fff028d80455c9a70824853bbb74530",
+      "ported_sha256": "3c8732d306fd6f95bcd9c05e02a90e3f4951e23684d887b1a67fb4283fb9183f"
+    },
+    {
+      "source": "arbox-server/frontend/index.html",
+      "target": "fizikal-server/frontend/index.html",
+      "source_sha256": "bfd366c12285307e63208cdde9506efcc3346df1f1eb7f02be82a50a8c39f70e",
+      "ported_sha256": "b05f630f5a3c8c35f6a12cb59fb86d9cc3cf7b27ba24099d97f24745e33a2f12"
+    },
+    {
+      "source": "arbox-server/frontend/membership-choice.js",
+      "target": "fizikal-server/frontend/membership-choice.js",
+      "source_sha256": "01109f7b9ea38d7d12040b6a004d7daea32e96b0ce65d57f68184ae6ea4fe4b0",
+      "ported_sha256": "01109f7b9ea38d7d12040b6a004d7daea32e96b0ce65d57f68184ae6ea4fe4b0"
+    },
+    {
+      "source": "arbox-server/frontend/membership-policy.js",
+      "target": "fizikal-server/frontend/membership-policy.js",
+      "source_sha256": "0cc38902fce6af474ebcb59dd46b562478ff6eb9e71930fec5a79dee970166b7",
+      "ported_sha256": "2584d8d61cab299694fbdb475999baf9fd9c66e94a8a2505f2c79bdaf3880c11"
+    },
+    {
+      "source": "arbox-server/frontend/membership-ui.css",
+      "target": "fizikal-server/frontend/membership-ui.css",
+      "source_sha256": "a81d1c578644e5cddcf1837df889d665232f9395e69364b41b8b68e924b3200c",
+      "ported_sha256": "a81d1c578644e5cddcf1837df889d665232f9395e69364b41b8b68e924b3200c"
+    },
+    {
+      "source": "arbox-server/frontend/membership-ui.js",
+      "target": "fizikal-server/frontend/membership-ui.js",
+      "source_sha256": "279a8fb84162e7b0c2798c1a36ff4cca03ca328ab866aad3b1340ccc14b7a0fd",
+      "ported_sha256": "279a8fb84162e7b0c2798c1a36ff4cca03ca328ab866aad3b1340ccc14b7a0fd"
+    },
+    {
+      "source": "arbox-server/frontend/notification-routes.js",
+      "target": "fizikal-server/frontend/notification-routes.js",
+      "source_sha256": "f0a49a9c1278ce2904258c8433fc8999ab31b0e2a519a137370e550317cbb8e5",
+      "ported_sha256": "f0a49a9c1278ce2904258c8433fc8999ab31b0e2a519a137370e550317cbb8e5"
+    },
+    {
+      "source": "arbox-server/frontend/release-notes.css",
+      "target": "fizikal-server/frontend/release-notes.css",
+      "source_sha256": "8ba00886c9fde51f8a5f365fe84d2db93f73e12ed64e27b3a91ccded329b2608",
+      "ported_sha256": "8ba00886c9fde51f8a5f365fe84d2db93f73e12ed64e27b3a91ccded329b2608"
+    },
+    {
+      "source": "arbox-server/frontend/release-notes.js",
+      "target": "fizikal-server/frontend/release-notes.js",
+      "source_sha256": "5b9d57ac88217d166b0d8576f6d7ed4fe07051edf377b85848eb49eaf53969e9",
+      "ported_sha256": "ecc500713de72a8a5e8ff6522a26df8292f4a2201ae5a1faa542a22002cf930e"
+    },
+    {
+      "source": "arbox-server/frontend/release-notes.json",
+      "target": "fizikal-server/frontend/release-notes.json",
+      "source_sha256": "162df74661b2b89511babf6106b2bab111b74801a3f22e92d81b25d022c9ba73",
+      "ported_sha256": "bb631c0083dcb35244f66f98faf850e8e3b634af80129431ff64893815fa8022"
+    },
+    {
+      "source": "arbox-server/frontend/schedule-navigation.js",
+      "target": "fizikal-server/frontend/schedule-navigation.js",
+      "source_sha256": "6eab0987cab0fd5ec36a0b55590bacaaf10c9293a7525791380fc625a607e0e1",
+      "ported_sha256": "6eab0987cab0fd5ec36a0b55590bacaaf10c9293a7525791380fc625a607e0e1"
+    },
+    {
+      "source": "arbox-server/frontend/studio-connections.js",
+      "target": "fizikal-server/frontend/studio-connections.js",
+      "source_sha256": "f5997239533f1515eb55d6097a863f0b3d3f93dd294a7d79f731cef1f9b786c9",
+      "ported_sha256": "ce2f9f1beb638f215acaca0e27641b304747b0bb52dd158eafe22a1dd4753860"
+    },
+    {
+      "source": "arbox-server/frontend/studio-management.js",
+      "target": "fizikal-server/frontend/studio-management.js",
+      "source_sha256": "875f8bc0e7f5fdb5a821b4fd39c3192f342d599e8058cf6a8b8d7c6d974fe8bd",
+      "ported_sha256": "875f8bc0e7f5fdb5a821b4fd39c3192f342d599e8058cf6a8b8d7c6d974fe8bd"
+    },
+    {
+      "source": "arbox-server/frontend/studio-navigation.js",
+      "target": "fizikal-server/frontend/studio-navigation.js",
+      "source_sha256": "8915cc14043848ed27e835796ea1981ca30c20219f49df032ac44be396407f9a",
+      "ported_sha256": "8915cc14043848ed27e835796ea1981ca30c20219f49df032ac44be396407f9a"
+    },
+    {
+      "source": "arbox-server/frontend/style.css",
+      "target": "fizikal-server/frontend/style.css",
+      "source_sha256": "29171d6b2b85291f3521ea259afb3d84465e20aee8fca7a2c8a56f1a30899cc5",
+      "ported_sha256": "29171d6b2b85291f3521ea259afb3d84465e20aee8fca7a2c8a56f1a30899cc5"
+    },
+    {
+      "source": "arbox-server/frontend/view.css",
+      "target": "fizikal-server/frontend/view.css",
+      "source_sha256": "b068507df9b7d101befafe40a8c76e7cb7327031c84edbff912e040f50e979dc",
+      "ported_sha256": "b068507df9b7d101befafe40a8c76e7cb7327031c84edbff912e040f50e979dc"
+    },
+    {
+      "source": "arbox-server/frontend/view.html",
+      "target": "fizikal-server/frontend/view.html",
+      "source_sha256": "4335591ff47f271d8073450debb4043edc87c6180fcf17a0f334bde3bd21c2a0",
+      "ported_sha256": "2ee3fa9eb27b760ef43182b455948b5d21e94b1b1caeb21366f3701d7ceafe56"
+    },
+    {
+      "source": "arbox-server/frontend/view.js",
+      "target": "fizikal-server/frontend/view.js",
+      "source_sha256": "4b860a17d605a3e3a7b395266825438304d5f4e6f663f3410f0f3259984cc8da",
+      "ported_sha256": "beafafd36af8ab179bf7a5c459eb4f190032dde65564bb0efadac84620445f84"
+    },
+    {
+      "source": "arbox-server/pytest.ini",
+      "target": "fizikal-server/pytest.ini",
+      "source_sha256": "957b854dd54400567c41de1cca1a58f17bcadd2b164b5aafc0dcf68dd6e16a2e",
+      "ported_sha256": "957b854dd54400567c41de1cca1a58f17bcadd2b164b5aafc0dcf68dd6e16a2e"
+    },
+    {
+      "source": "arbox-server/requirements-test.lock",
+      "target": "fizikal-server/requirements-test.lock",
+      "source_sha256": "47d39e249b48bb18c23a8d37083d926f64d443f0be0058c353be8bdbc8ead31a",
+      "ported_sha256": "47d39e249b48bb18c23a8d37083d926f64d443f0be0058c353be8bdbc8ead31a"
+    },
+    {
+      "source": "arbox-server/requirements-test.txt",
+      "target": "fizikal-server/requirements-test.txt",
+      "source_sha256": "f681e72105ab5485949450d00eaa024d5b46ff58f578243996019c4347479484",
+      "ported_sha256": "f681e72105ab5485949450d00eaa024d5b46ff58f578243996019c4347479484"
+    },
+    {
+      "source": "arbox-server/requirements.lock",
+      "target": "fizikal-server/requirements.lock",
+      "source_sha256": "2080e656a2e281ba1cc7eb5d9469d6f7be6d0cd715f3fd6a983e674c54f1b586",
+      "ported_sha256": "2080e656a2e281ba1cc7eb5d9469d6f7be6d0cd715f3fd6a983e674c54f1b586"
+    },
+    {
+      "source": "arbox-server/requirements.txt",
+      "target": "fizikal-server/requirements.txt",
+      "source_sha256": "e261a2c0cb8fbe4871cd469879abb20ba64cb14390cefc60dd893a115d6aa233",
+      "ported_sha256": "e261a2c0cb8fbe4871cd469879abb20ba64cb14390cefc60dd893a115d6aa233"
+    },
+    {
+      "source": "arbox-server/scripts/local_journal_demo.py",
+      "target": "fizikal-server/scripts/local_journal_demo.py",
+      "source_sha256": "b96bb3d0a4ebaeb29d31d7e1ec49649f087f01aff259d2cda8b73de0e66c9f0b",
+      "ported_sha256": "7fd4c4003ffcfd64d25877b72c6040710e0650e8747d737bd920b5631e6f9786"
+    },
+    {
+      "source": "arbox-server/scripts/update_exercise_catalog.py",
+      "target": "fizikal-server/scripts/update_exercise_catalog.py",
+      "source_sha256": "9c218904f87187929deba6a36dc5e70e3bd5c2566b3bbe52fb62e25ea3bea295",
+      "ported_sha256": "5dc0a8818a92a6a4320e835bbe78bd5d9c0ce8a071de5132de18f9d01390f985"
+    },
+    {
+      "source": "arbox-server/tests/google_calendar.cjs",
+      "target": "fizikal-server/tests/google_calendar.cjs",
+      "source_sha256": "c8068bd2d6cf77d529f7dfc5190aa3ff43fe9e14ed98f6ae967f9d9ded41192b",
+      "ported_sha256": "252d28f5df1e3947891123fc42f96d0202d406a5c6b8918fe80ef8894f1c0ac5"
+    },
+    {
+      "source": "arbox-server/tests/test_activity_period.cjs",
+      "target": "fizikal-server/tests/test_activity_period.cjs",
+      "source_sha256": "f9f6da930ac9b674ab7b3e642f2ef1ea7e178eb25794362bc90362d25fcf62b0",
+      "ported_sha256": "f9f6da930ac9b674ab7b3e642f2ef1ea7e178eb25794362bc90362d25fcf62b0"
+    },
+    {
+      "source": "arbox-server/tests/test_api.py",
+      "target": "fizikal-server/tests/test_api.py",
+      "source_sha256": "8b8e5657a9025da4e4044dc8e56aba50ccf34b01cd67d282e421cc1d37a80457",
+      "ported_sha256": "145c741f497d023c921e7442fbda5e0394c8e18e84735444580bdc29dd6243bf"
+    },
+    {
+      "source": "arbox-server/tests/test_attendees.cjs",
+      "target": "fizikal-server/tests/test_attendees.cjs",
+      "source_sha256": "5d32d3a388e03c4290f4c5f42594da874df7e11947269e4ffd965a6be57a3347",
+      "ported_sha256": "4cc98f473cd9269ca101bebcb9e16ee2f460013e01019ee66969d6ab613daced"
+    },
+    {
+      "source": "arbox-server/tests/test_attendees.py",
+      "target": "fizikal-server/tests/test_attendees.py",
+      "source_sha256": "34a6ef4115d0b9ab1390c8aadab6c862373297ee50f720f85b218ef99b9fd4fd",
+      "ported_sha256": "65130296de56a10c059792fe6f4a1224db29a9bb25ebd27175580a7f33d73261"
+    },
+    {
+      "source": "arbox-server/tests/test_automation_occurrences.py",
+      "target": "fizikal-server/tests/test_automation_occurrences.py",
+      "source_sha256": "973d7a273093fae780e50a5df909d5d23fce10a518ea2a1e0b1269acd63af89f",
+      "ported_sha256": "973d7a273093fae780e50a5df909d5d23fce10a518ea2a1e0b1269acd63af89f"
+    },
+    {
+      "source": "arbox-server/tests/test_balance_reminder.py",
+      "target": "fizikal-server/tests/test_balance_reminder.py",
+      "source_sha256": "134ecc9331e0125c5d6f1e2c17d45e5423f5f634d87669dfe9d7f984328fee79",
+      "ported_sha256": "134ecc9331e0125c5d6f1e2c17d45e5423f5f634d87669dfe9d7f984328fee79"
+    },
+    {
+      "source": "arbox-server/tests/test_booking_evidence_refresh.py",
+      "target": "fizikal-server/tests/test_booking_evidence_refresh.py",
+      "source_sha256": "49236f6d6bd673703ba19bb09fb80b0dade6e008db756875a6fdbd1203aec5b2",
+      "ported_sha256": "da6e12edf4e639d9e67b893d1f3bbdadb710e43ba6d5a4ff6b58493ff9b68dca"
+    },
+    {
+      "source": "arbox-server/tests/test_build_info.py",
+      "target": "fizikal-server/tests/test_build_info.py",
+      "source_sha256": "18962ed3b809bd85223eb848c3a1ee8a512c76a7722359956c018fc03ad12b31",
+      "ported_sha256": "ad461d4d4632a0f6d785408ba39757d76885071742eab25b04ff26c6525b27b2"
+    },
+    {
+      "source": "arbox-server/tests/test_cancel_confirmation.cjs",
+      "target": "fizikal-server/tests/test_cancel_confirmation.cjs",
+      "source_sha256": "70c1abf811696ec9b6525624a021b95a34af855b12556af95bb8f0337579f2c7",
+      "ported_sha256": "d72a42acd0427da9cd9c48e2277df8b3cea66a9507c50376ab3f5b78c9228120"
+    },
+    {
+      "source": "arbox-server/tests/test_cancellation_flow.py",
+      "target": "fizikal-server/tests/test_cancellation_flow.py",
+      "source_sha256": "1eb1da35a588e3869c4349fd783391912fdb3a3c4495fd7768c1cc05d623825e",
+      "ported_sha256": "117ca08593a995b7b12f7529516fd4b0fe1f2d892c1271e6533fec23ec0c997f"
+    },
+    {
+      "source": "arbox-server/tests/test_connections.py",
+      "target": "fizikal-server/tests/test_connections.py",
+      "source_sha256": "c4b89ad660407054225cbd866629b78a959dbd420d80103da7aa428685a781e6",
+      "ported_sha256": "bdb0abf6eb2524e51d0d7d1fffe5f463fd5b22d82cecdb1ac15b8b6bb8ac04ba"
+    },
+    {
+      "source": "arbox-server/tests/test_connections_api.py",
+      "target": "fizikal-server/tests/test_connections_api.py",
+      "source_sha256": "b67616efb5b62ebcd19aea38303f10391ec72e22619f51c7d72e93b1f6d2e90d",
+      "ported_sha256": "94650ee2b8e1fbd1bce15f5c0d60374e220a63a45e683cdb75db004048dde016"
+    },
+    {
+      "source": "arbox-server/tests/test_discord_bot.py",
+      "target": "fizikal-server/tests/test_discord_bot.py",
+      "source_sha256": "ac5961c5a725d6dbeb50e8ca00f32415ef654bfc2e2e490c13e2ae413db49a59",
+      "ported_sha256": "a937df32252d420de22adae73cd3f79f8695b088955f89121d32f220975fb847"
+    },
+    {
+      "source": "arbox-server/tests/test_discord_notify.py",
+      "target": "fizikal-server/tests/test_discord_notify.py",
+      "source_sha256": "c9cb5b1b00ea796d0646973ad4b987930fea64498c3fe94d292048726f572827",
+      "ported_sha256": "ca67f257df3c0f5be8f9dac770522635f99d0b97e790882d8fcb8949d9a80e3e"
+    },
+    {
+      "source": "arbox-server/tests/test_external_cancellations.py",
+      "target": "fizikal-server/tests/test_external_cancellations.py",
+      "source_sha256": "ea7367cd4e5d831595cb83cce2955cd7ad14e0b996f4da7c5a292ccfadf934a8",
+      "ported_sha256": "ea7367cd4e5d831595cb83cce2955cd7ad14e0b996f4da7c5a292ccfadf934a8"
+    },
+    {
+      "source": "arbox-server/tests/test_external_url.py",
+      "target": "fizikal-server/tests/test_external_url.py",
+      "source_sha256": "392f281e56599aefc4684a17bd2faee4e0d668c830c98f0071f839bd1091826a",
+      "ported_sha256": "f84a91135244a299bb10d69497a82b8e41034f8de0374da3b75619b0a1489047"
+    },
+    {
+      "source": "arbox-server/tests/test_feedback_form.py",
+      "target": "fizikal-server/tests/test_feedback_form.py",
+      "source_sha256": "5cfdbf1974c2fedec787c59347373d1bb04b8e856191521b288fa17e7459b3a6",
+      "ported_sha256": "aa9a4b2135f54ac400b2a137bae898659daf56088c0a5f16168146c816d2c0ae"
+    },
+    {
+      "source": "arbox-server/tests/test_feedback_form_ui.cjs",
+      "target": "fizikal-server/tests/test_feedback_form_ui.cjs",
+      "source_sha256": "3d1b6d2a278d94d4ccd2aeb1fcf8b61f6efa14dc52728b371dbd63178b190e2d",
+      "ported_sha256": "3d1b6d2a278d94d4ccd2aeb1fcf8b61f6efa14dc52728b371dbd63178b190e2d"
+    },
+    {
+      "source": "arbox-server/tests/test_filter_picker.cjs",
+      "target": "fizikal-server/tests/test_filter_picker.cjs",
+      "source_sha256": "448a9c1d4b976a48c54408991902c28bee3095287d10cd849dd5358d05672e53",
+      "ported_sha256": "448a9c1d4b976a48c54408991902c28bee3095287d10cd849dd5358d05672e53"
+    },
+    {
+      "source": "arbox-server/tests/test_google_calendar.py",
+      "target": "fizikal-server/tests/test_google_calendar.py",
+      "source_sha256": "1e4fa3e5d1aef4a57b2b5713215af669dee85f7312e8adc8d7edb618453e0599",
+      "ported_sha256": "1cf80e25df67889b84ba4c7a99122c2aa149b27ff1954831aeb1cbf735a9cf87"
+    },
+    {
+      "source": "arbox-server/tests/test_ha_app_panel.cjs",
+      "target": "fizikal-server/tests/test_ha_app_panel.cjs",
+      "source_sha256": "1529518844677b08dc1d87ef96b2af5cf9d5743cae07bfcb9dff930e26b71fab",
+      "ported_sha256": "94fa1970479bcca3229356dab2d3874eb29341d0edac79c928a4d2fe7b5318a6"
+    },
+    {
+      "source": "arbox-server/tests/test_ha_feedback_panel.cjs",
+      "target": "fizikal-server/tests/test_ha_feedback_panel.cjs",
+      "source_sha256": "6101d491abdaf6aaa300b77c07dfc08656d6019913f99dba5c7993e6eb1d7656",
+      "ported_sha256": "08a4bea677b5f5167f6ebc378bb228cff6bbab4823699073560c6a6498fe5874"
+    },
+    {
+      "source": "arbox-server/tests/test_ha_panel_journal.cjs",
+      "target": "fizikal-server/tests/test_ha_panel_journal.cjs",
+      "source_sha256": "a3e5c71d3c7c979302f2748e520c8a421d97042e0f7a2fafd070f69c3589222f",
+      "ported_sha256": "945c467b65426b003f8d809da9db64d2ebe3dfbd3ccbc2a1fee6c73e8bb07a50"
+    },
+    {
+      "source": "arbox-server/tests/test_ical.py",
+      "target": "fizikal-server/tests/test_ical.py",
+      "source_sha256": "df61dad8b0e236a44faf43fc7071a0500b18a58b59b2b5fad5ebab2627a054ef",
+      "ported_sha256": "73163a32b8cea3e9368e2a3eabb9b68584651214d23818f6cb7f7b677fb4b2d7"
+    },
+    {
+      "source": "arbox-server/tests/test_journal.py",
+      "target": "fizikal-server/tests/test_journal.py",
+      "source_sha256": "5af3dc0ff6a8aeae12fa65e0f35f854b1288c895bcdf03f79690ed340c4dbb5b",
+      "ported_sha256": "8cb45ad258b90cc66786eb478676367f348e7e78998919fe4dfec08f912ac10f"
+    },
+    {
+      "source": "arbox-server/tests/test_journal_preview.py",
+      "target": "fizikal-server/tests/test_journal_preview.py",
+      "source_sha256": "872f733758a025553c1c88401cb7a29e79ecc90bbeb5f6bfd9ef2245a466ce63",
+      "ported_sha256": "872f733758a025553c1c88401cb7a29e79ecc90bbeb5f6bfd9ef2245a466ce63"
+    },
+    {
+      "source": "arbox-server/tests/test_membership_choice.cjs",
+      "target": "fizikal-server/tests/test_membership_choice.cjs",
+      "source_sha256": "c2da6fe32d659e864034d247cba1e041bf93055943470c852aad645dff8c9c9d",
+      "ported_sha256": "a4aba27f8e0773dd686f3744c0283a68a4f2dc389dda3f4bd1c00a37677518d1"
+    },
+    {
+      "source": "arbox-server/tests/test_membership_policy.cjs",
+      "target": "fizikal-server/tests/test_membership_policy.cjs",
+      "source_sha256": "11851f6ed3626e6094e096459d0798aecc54e93a0c72d465f11f9857257648d6",
+      "ported_sha256": "a88dbe83443b2a519fb53ec62b28cff5bbcdc27b7c6ff61d30f295684942f1d2"
+    },
+    {
+      "source": "arbox-server/tests/test_membership_policy.py",
+      "target": "fizikal-server/tests/test_membership_policy.py",
+      "source_sha256": "fc800a1ec901820694d6e166eb707da4cfa746263c32c50ee44cdda8938c95f9",
+      "ported_sha256": "cff2dcf04459446944738840660ce9d8bdecb68d48db66d085f969fef41e8272"
+    },
+    {
+      "source": "arbox-server/tests/test_membership_ui.cjs",
+      "target": "fizikal-server/tests/test_membership_ui.cjs",
+      "source_sha256": "a1f21fcc6091b5d75105a9e3c13abea1be1a0d778da2abad47641b81649b808f",
+      "ported_sha256": "4b36ba10f5217034ca1c02f7857839e8d1fed7be4f531c333f7575e058ab03a8"
+    },
+    {
+      "source": "arbox-server/tests/test_notification_routing.py",
+      "target": "fizikal-server/tests/test_notification_routing.py",
+      "source_sha256": "966bd2d4c8f9e78dc8198d474cbb96343872dd61d8de0c5233ccb41d88fbb413",
+      "ported_sha256": "966bd2d4c8f9e78dc8198d474cbb96343872dd61d8de0c5233ccb41d88fbb413"
+    },
+    {
+      "source": "arbox-server/tests/test_notify.py",
+      "target": "fizikal-server/tests/test_notify.py",
+      "source_sha256": "25d7332633f0623d6eb829407b553d5a775d95d855e9aa71a37714150637d3ab",
+      "ported_sha256": "0e32b06f653ce0813fff471356ba777b05970698913e02bedf410da83825f6f8"
+    },
+    {
+      "source": "arbox-server/tests/test_panel_calendar.cjs",
+      "target": "fizikal-server/tests/test_panel_calendar.cjs",
+      "source_sha256": "8ea2da1aa33658dbe6742002140f70c2f67c02d311221b9db492d8bb84254dcd",
+      "ported_sha256": "4f93baca9efbf41f9dfb201b7e2cb8abb427abc6e95c8e4d878ee24634794301"
+    },
+    {
+      "source": "arbox-server/tests/test_planning_actions.py",
+      "target": "fizikal-server/tests/test_planning_actions.py",
+      "source_sha256": "1ad71b2dfce1d0b0fa2301d56e1f9db54f6a287b2f0e365edd11e35246b7e608",
+      "ported_sha256": "1ad71b2dfce1d0b0fa2301d56e1f9db54f6a287b2f0e365edd11e35246b7e608"
+    },
+    {
+      "source": "arbox-server/tests/test_planning_history.py",
+      "target": "fizikal-server/tests/test_planning_history.py",
+      "source_sha256": "d390262b07257a81f9a1b80976e12fe28623baf9ed9c744e1a8d568416a70d17",
+      "ported_sha256": "d390262b07257a81f9a1b80976e12fe28623baf9ed9c744e1a8d568416a70d17"
+    },
+    {
+      "source": "arbox-server/tests/test_planning_intent.py",
+      "target": "fizikal-server/tests/test_planning_intent.py",
+      "source_sha256": "fa4a64c6f2df9c6e378d1f18e520bee60fe5abb0bd080c7ffddb9075206e42a1",
+      "ported_sha256": "bede6161069bcea868a1c81e9cd64f35e31586c3130a3bd10b60c875527181c7"
+    },
+    {
+      "source": "arbox-server/tests/test_planning_membership_ui.py",
+      "target": "fizikal-server/tests/test_planning_membership_ui.py",
+      "source_sha256": "5d521ebc1bdde46125d2411fc5ca46c514086c35ad9ccc51e45887e26318df80",
+      "ported_sha256": "1724185fabe63a38510453269c424e171feeee4cbe60c9d65644290b861ea79c"
+    },
+    {
+      "source": "arbox-server/tests/test_preflight_timing.py",
+      "target": "fizikal-server/tests/test_preflight_timing.py",
+      "source_sha256": "947fd1a97a20dabcdd80a9bb2328e554b42643c4f8877c0d4a46a713c6c3ed50",
+      "ported_sha256": "c0689a463081026860aa392a550d9b136bac081db2dd5819c51dde48b2ad7f01"
+    },
+    {
+      "source": "arbox-server/tests/test_release_notes.cjs",
+      "target": "fizikal-server/tests/test_release_notes.cjs",
+      "source_sha256": "ddaabe571abf02b61b8cfbdcefc3c676503c198be5b2e6ed08cbb789f0cf4f23",
+      "ported_sha256": "ddaabe571abf02b61b8cfbdcefc3c676503c198be5b2e6ed08cbb789f0cf4f23"
+    },
+    {
+      "source": "arbox-server/tests/test_release_notes.py",
+      "target": "fizikal-server/tests/test_release_notes.py",
+      "source_sha256": "d090a122bce271cdc4639c3ee4bd55f83fc5333115391769ebae5422912137fd",
+      "ported_sha256": "d090a122bce271cdc4639c3ee4bd55f83fc5333115391769ebae5422912137fd"
+    },
+    {
+      "source": "arbox-server/tests/test_retired_learning.py",
+      "target": "fizikal-server/tests/test_retired_learning.py",
+      "source_sha256": "6c4b0423cac7c6e2761d7da063b63e11a2d221e1b64f0b4e5a72c06cd5d03da5",
+      "ported_sha256": "6c4b0423cac7c6e2761d7da063b63e11a2d221e1b64f0b4e5a72c06cd5d03da5"
+    },
+    {
+      "source": "arbox-server/tests/test_rule_monitor.py",
+      "target": "fizikal-server/tests/test_rule_monitor.py",
+      "source_sha256": "e5ce95d48b5e9a67b64bf6a0748d228b0f1e05193dcb552a661681b666090ba8",
+      "ported_sha256": "e5ce95d48b5e9a67b64bf6a0748d228b0f1e05193dcb552a661681b666090ba8"
+    },
+    {
+      "source": "arbox-server/tests/test_rules.py",
+      "target": "fizikal-server/tests/test_rules.py",
+      "source_sha256": "7ba1c30766e3609e8215965a45243e3ab7c350acd172c43cf8e24f4b21f40938",
+      "ported_sha256": "d867631f26305bb66130885a3474513aba537536c0ccb510033c1ac8b7de8e77"
+    },
+    {
+      "source": "arbox-server/tests/test_schedule_navigation.cjs",
+      "target": "fizikal-server/tests/test_schedule_navigation.cjs",
+      "source_sha256": "1db4ace64d03ccd976882599d21776d3e662f916dad1e9a3e838079e54f9d78b",
+      "ported_sha256": "1db4ace64d03ccd976882599d21776d3e662f916dad1e9a3e838079e54f9d78b"
+    },
+    {
+      "source": "arbox-server/tests/test_settings.py",
+      "target": "fizikal-server/tests/test_settings.py",
+      "source_sha256": "afcd6110bb635abfb2dab9bd3834ace78bf4996da89bc727241c2fccdcdcaf55",
+      "ported_sha256": "afcd6110bb635abfb2dab9bd3834ace78bf4996da89bc727241c2fccdcdcaf55"
+    },
+    {
+      "source": "arbox-server/tests/test_store.py",
+      "target": "fizikal-server/tests/test_store.py",
+      "source_sha256": "597c4653a38403504225630005aeca58fcd4e32062b49a75f25dfddf41586012",
+      "ported_sha256": "71ab82f7ed103fb11199766bc53b293e7637634a72fc6c659ed32b4cecda5594"
+    },
+    {
+      "source": "arbox-server/tests/test_studio_callbacks.py",
+      "target": "fizikal-server/tests/test_studio_callbacks.py",
+      "source_sha256": "97b30deccb65ddaac3698d637cf29c2cde8b676f394144ca952d3820910140fd",
+      "ported_sha256": "97b30deccb65ddaac3698d637cf29c2cde8b676f394144ca952d3820910140fd"
+    },
+    {
+      "source": "arbox-server/tests/test_studio_cancellations.py",
+      "target": "fizikal-server/tests/test_studio_cancellations.py",
+      "source_sha256": "a5e7c4c36e62f0fb6ca9308d420d5c76971f22c703c6a93edb03b4b5d817bb38",
+      "ported_sha256": "2496eea7c1a3d39e345e1e126cc16ff7001f34a06275da0a163f2d319bc251ba"
+    },
+    {
+      "source": "arbox-server/tests/test_studio_connections.cjs",
+      "target": "fizikal-server/tests/test_studio_connections.cjs",
+      "source_sha256": "69f16170ef7ba24c6f163ef0794a4b05f3afbcfbb697735424d2739df53e49a5",
+      "ported_sha256": "1d88f7a0702fd534778065ae0d40721ae90eacc0f3a6f30ffe06da8417a29b18"
+    },
+    {
+      "source": "arbox-server/tests/test_studio_context.py",
+      "target": "fizikal-server/tests/test_studio_context.py",
+      "source_sha256": "741be65feed9ddf28ef974f2e5f11553b5dd406b52e7d0b672db3e049c04e63d",
+      "ported_sha256": "ecbe2fc407133073dfef746374a4d144549b5bf9e08959abc23305dc6c163213"
+    },
+    {
+      "source": "arbox-server/tests/test_studio_management.cjs",
+      "target": "fizikal-server/tests/test_studio_management.cjs",
+      "source_sha256": "da919b1a37f277b5d596467c221d38f1e2543c5d4628f55eccdb490e92c8ba4f",
+      "ported_sha256": "da919b1a37f277b5d596467c221d38f1e2543c5d4628f55eccdb490e92c8ba4f"
+    },
+    {
+      "source": "arbox-server/tests/test_studio_navigation.cjs",
+      "target": "fizikal-server/tests/test_studio_navigation.cjs",
+      "source_sha256": "c59bd62893eae832cc69a189df216820a02c89a78d485cd786868f867e6013a6",
+      "ported_sha256": "c59bd62893eae832cc69a189df216820a02c89a78d485cd786868f867e6013a6"
+    },
+    {
+      "source": "arbox-server/tests/test_studio_runtime.py",
+      "target": "fizikal-server/tests/test_studio_runtime.py",
+      "source_sha256": "ce095854cc697f980500a7b1994f6282479d012b5e27d3b86201ee253d432f21",
+      "ported_sha256": "ce095854cc697f980500a7b1994f6282479d012b5e27d3b86201ee253d432f21"
+    },
+    {
+      "source": "arbox-server/tests/test_sync.py",
+      "target": "fizikal-server/tests/test_sync.py",
+      "source_sha256": "7042b14d07407cfd6c12b8b5af02d7df268b8843707b8a8057056d4aaf0df41e",
+      "ported_sha256": "4ce8e77a298cd8602bb2ece44ad0964dcbaefb5d8b06b4298572b1fd97a8161d"
+    },
+    {
+      "source": "arbox-server/tests/test_view_api.py",
+      "target": "fizikal-server/tests/test_view_api.py",
+      "source_sha256": "38df1184c09c01414c5f9460a1a9c819fd70a6cd26814c55686d109daede4b64",
+      "ported_sha256": "bcaefa2243eb85841e87e38be9a79d114b4b6d3cbf150f0dc06b6a1969d76481"
+    },
+    {
+      "source": "arbox-server/tests/test_view_planning.py",
+      "target": "fizikal-server/tests/test_view_planning.py",
+      "source_sha256": "fa0311316aa7432ca2991d1ea812bc401a6f6e255f15bdd56498a3091ab933c8",
+      "ported_sha256": "fa0311316aa7432ca2991d1ea812bc401a6f6e255f15bdd56498a3091ab933c8"
+    },
+    {
+      "source": "custom_components/arbox/__init__.py",
+      "target": "custom_components/fizikal_companion/__init__.py",
+      "source_sha256": "3ad87410ed7aead4a6f1dfaa69e6f3ee8c5f1705d31c0d74c167ba1e143a6472",
+      "ported_sha256": "c394868a576b631946b10768e51440320ac0d9039b2c5b514cc4d7f125b1c6e3"
+    },
+    {
+      "source": "custom_components/arbox/brand/dark_icon.png",
+      "target": "custom_components/fizikal_companion/brand/dark_icon.png",
+      "source_sha256": "5b61e24144292bf756305a1c173b226aba2000fc68474522d0cd3e9c20a46eb2",
+      "ported_sha256": "5b61e24144292bf756305a1c173b226aba2000fc68474522d0cd3e9c20a46eb2"
+    },
+    {
+      "source": "custom_components/arbox/brand/dark_logo.png",
+      "target": "custom_components/fizikal_companion/brand/dark_logo.png",
+      "source_sha256": "5b61e24144292bf756305a1c173b226aba2000fc68474522d0cd3e9c20a46eb2",
+      "ported_sha256": "5b61e24144292bf756305a1c173b226aba2000fc68474522d0cd3e9c20a46eb2"
+    },
+    {
+      "source": "custom_components/arbox/brand/icon.png",
+      "target": "custom_components/fizikal_companion/brand/icon.png",
+      "source_sha256": "5b61e24144292bf756305a1c173b226aba2000fc68474522d0cd3e9c20a46eb2",
+      "ported_sha256": "5b61e24144292bf756305a1c173b226aba2000fc68474522d0cd3e9c20a46eb2"
+    },
+    {
+      "source": "custom_components/arbox/brand/icon@2x.png",
+      "target": "custom_components/fizikal_companion/brand/icon@2x.png",
+      "source_sha256": "6416f49fbbd7a4f71d53a76f71bd8e82d98f1e20ce160ef5ad44d487b64fdb5e",
+      "ported_sha256": "6416f49fbbd7a4f71d53a76f71bd8e82d98f1e20ce160ef5ad44d487b64fdb5e"
+    },
+    {
+      "source": "custom_components/arbox/brand/logo.png",
+      "target": "custom_components/fizikal_companion/brand/logo.png",
+      "source_sha256": "5b61e24144292bf756305a1c173b226aba2000fc68474522d0cd3e9c20a46eb2",
+      "ported_sha256": "5b61e24144292bf756305a1c173b226aba2000fc68474522d0cd3e9c20a46eb2"
+    },
+    {
+      "source": "custom_components/arbox/brand/logo@2x.png",
+      "target": "custom_components/fizikal_companion/brand/logo@2x.png",
+      "source_sha256": "6416f49fbbd7a4f71d53a76f71bd8e82d98f1e20ce160ef5ad44d487b64fdb5e",
+      "ported_sha256": "6416f49fbbd7a4f71d53a76f71bd8e82d98f1e20ce160ef5ad44d487b64fdb5e"
+    },
+    {
+      "source": "custom_components/arbox/button.py",
+      "target": "custom_components/fizikal_companion/button.py",
+      "source_sha256": "43a5f683f54dae06d782086b19bbb3a72fa99afae2d4c9cedc55d7c3c60584fd",
+      "ported_sha256": "5e4b4516be69f5bac8458c40bd9756d68af278b3a04edbca0aab627fc17bdeb0"
+    },
+    {
+      "source": "custom_components/arbox/calendar.py",
+      "target": "custom_components/fizikal_companion/calendar.py",
+      "source_sha256": "c9b5bf683b2e0ef1279d08a0727087c6e14487cbcbafd9186816a3c1b3ec72d7",
+      "ported_sha256": "6d088cd5e99ec825b2aa20e45d69cc78f60cd6ba095ea61d9951e72ce2f48c3e"
+    },
+    {
+      "source": "custom_components/arbox/config_flow.py",
+      "target": "custom_components/fizikal_companion/config_flow.py",
+      "source_sha256": "9cbe7b06bb12e1d197d22f0808ef9e455170c75496650538d17784191c06a8c2",
+      "ported_sha256": "f9c59237e9bb6939a62bd4825af8771dd8f9a381bb09cb022bf118d3bfb52f2e"
+    },
+    {
+      "source": "custom_components/arbox/const.py",
+      "target": "custom_components/fizikal_companion/const.py",
+      "source_sha256": "910c6b9edd4928af4efff2d1435df100d2246bc0a97eb44878648921852c0015",
+      "ported_sha256": "7ceb5b039f487d30111a495d7d333b76099440a989a7583d3d496427b59abed1"
+    },
+    {
+      "source": "custom_components/arbox/coordinator.py",
+      "target": "custom_components/fizikal_companion/coordinator.py",
+      "source_sha256": "e6158ed890ce469cfced1c6ca7b2de7602198dd52cf879e03e543ebd3d3f5499",
+      "ported_sha256": "d8d1d3ce9d3f9b35639454c806da9189cb5c65f2db186df91ef8725539b1e4cf"
+    },
+    {
+      "source": "custom_components/arbox/entity.py",
+      "target": "custom_components/fizikal_companion/entity.py",
+      "source_sha256": "66c9b31786394c64e745a54b90ec52621dad0d32b63026a62d85104de078ea16",
+      "ported_sha256": "263f9e815d16a97573b2dd1ec5f1a10c507cf7e8cc31f7de86e1b476d57c50a5"
+    },
+    {
+      "source": "custom_components/arbox/feedback.py",
+      "target": "custom_components/fizikal_companion/feedback.py",
+      "source_sha256": "f7e8b2d004d6c1f23a1296b8370b476e6a5f745e9e90202d5b15088584a91acb",
+      "ported_sha256": "b02f3323427aae46d7bb5eca123d147a84b74baf74e521735a7b12d09cef41de"
+    },
+    {
+      "source": "custom_components/arbox/frontend/app-panel.css",
+      "target": "custom_components/fizikal_companion/frontend/app-panel.css",
+      "source_sha256": "af839f02c1b3619030e58bbe107ed0aef858c0c6129de2e645091c3701945e7b",
+      "ported_sha256": "af839f02c1b3619030e58bbe107ed0aef858c0c6129de2e645091c3701945e7b"
+    },
+    {
+      "source": "custom_components/arbox/frontend/app-panel.js",
+      "target": "custom_components/fizikal_companion/frontend/app-panel.js",
+      "source_sha256": "fe3eda21a6763a831db9d714172b6b62ede9cbe8ecbc8a99f5aaad1864a08b97",
+      "ported_sha256": "866b2c2429cd879b7938fe775e9935e5ff54b32a1322ddd9fe90c0c4f9f6bc1a"
+    },
+    {
+      "source": "custom_components/arbox/frontend/attendees.css",
+      "target": "custom_components/fizikal_companion/frontend/attendees.css",
+      "source_sha256": "53de32de395f921b2658819cb645512e48ccfce109128bcbe2a2e9da05bf1bd1",
+      "ported_sha256": "53de32de395f921b2658819cb645512e48ccfce109128bcbe2a2e9da05bf1bd1"
+    },
+    {
+      "source": "custom_components/arbox/frontend/attendees.js",
+      "target": "custom_components/fizikal_companion/frontend/attendees.js",
+      "source_sha256": "7a34137eac866ea82d9a7f118022f180ffe858cbe34369185ba6b02df4856e67",
+      "ported_sha256": "7d175cdd18162c87498db07fa292f0d04ff43bd25400b7651a2570ed371837e4"
+    },
+    {
+      "source": "custom_components/arbox/frontend/brand/icon.svg",
+      "target": "custom_components/fizikal_companion/frontend/brand/icon.svg",
+      "source_sha256": "a292e43c2f6f9c5e960231bcf802d2d0f301cd7a0c6897580fe4408af90ac37c",
+      "ported_sha256": "a292e43c2f6f9c5e960231bcf802d2d0f301cd7a0c6897580fe4408af90ac37c"
+    },
+    {
+      "source": "custom_components/arbox/frontend/cancel-confirmation.js",
+      "target": "custom_components/fizikal_companion/frontend/cancel-confirmation.js",
+      "source_sha256": "c95376ea6c3e6721234a39c71498bbdb3dde9036da54894910e265aa621c042d",
+      "ported_sha256": "58e0576a9b124f83241dd972059d401eb5ff13b74c8e2b55a01cba3cc9db0991"
+    },
+    {
+      "source": "custom_components/arbox/frontend/feedback-form.js",
+      "target": "custom_components/fizikal_companion/frontend/feedback-form.js",
+      "source_sha256": "b33a79910039519cfb9503110e36074c9834324df2a1cbce47b90d086aa64cac",
+      "ported_sha256": "dae448dba765471e8d5fc787e557c49b1b3ad99b8f3faf75260aeaeca4268e8d"
+    },
+    {
+      "source": "custom_components/arbox/frontend/feedback.css",
+      "target": "custom_components/fizikal_companion/frontend/feedback.css",
+      "source_sha256": "95f7c181230453fdeb8ae7050b9a8c881c80fe65717bbffaba47a3108412aba4",
+      "ported_sha256": "95f7c181230453fdeb8ae7050b9a8c881c80fe65717bbffaba47a3108412aba4"
+    },
+    {
+      "source": "custom_components/arbox/frontend/filter-picker.js",
+      "target": "custom_components/fizikal_companion/frontend/filter-picker.js",
+      "source_sha256": "77e01f33f054e3243475ae7e2e78c4fe72a52421daacabdaae1f3418a9b3e516",
+      "ported_sha256": "77e01f33f054e3243475ae7e2e78c4fe72a52421daacabdaae1f3418a9b3e516"
+    },
+    {
+      "source": "custom_components/arbox/frontend/membership-choice.js",
+      "target": "custom_components/fizikal_companion/frontend/membership-choice.js",
+      "source_sha256": "01109f7b9ea38d7d12040b6a004d7daea32e96b0ce65d57f68184ae6ea4fe4b0",
+      "ported_sha256": "01109f7b9ea38d7d12040b6a004d7daea32e96b0ce65d57f68184ae6ea4fe4b0"
+    },
+    {
+      "source": "custom_components/arbox/frontend/membership-policy.js",
+      "target": "custom_components/fizikal_companion/frontend/membership-policy.js",
+      "source_sha256": "0cc38902fce6af474ebcb59dd46b562478ff6eb9e71930fec5a79dee970166b7",
+      "ported_sha256": "2584d8d61cab299694fbdb475999baf9fd9c66e94a8a2505f2c79bdaf3880c11"
+    },
+    {
+      "source": "custom_components/arbox/frontend/membership-ui.css",
+      "target": "custom_components/fizikal_companion/frontend/membership-ui.css",
+      "source_sha256": "a81d1c578644e5cddcf1837df889d665232f9395e69364b41b8b68e924b3200c",
+      "ported_sha256": "a81d1c578644e5cddcf1837df889d665232f9395e69364b41b8b68e924b3200c"
+    },
+    {
+      "source": "custom_components/arbox/frontend/membership-ui.js",
+      "target": "custom_components/fizikal_companion/frontend/membership-ui.js",
+      "source_sha256": "279a8fb84162e7b0c2798c1a36ff4cca03ca328ab866aad3b1340ccc14b7a0fd",
+      "ported_sha256": "279a8fb84162e7b0c2798c1a36ff4cca03ca328ab866aad3b1340ccc14b7a0fd"
+    },
+    {
+      "source": "custom_components/arbox/frontend/panel-calendar.css",
+      "target": "custom_components/fizikal_companion/frontend/panel-calendar.css",
+      "source_sha256": "e792bb01259e52bfdfc2885421bda8dd9f18e6f0e36149876865d98cf432107e",
+      "ported_sha256": "e792bb01259e52bfdfc2885421bda8dd9f18e6f0e36149876865d98cf432107e"
+    },
+    {
+      "source": "custom_components/arbox/frontend/panel-calendar.js",
+      "target": "custom_components/fizikal_companion/frontend/panel-calendar.js",
+      "source_sha256": "e900ba7624e531efaf826458ce50a04ade9541aca6436197185cd625cfa9b486",
+      "ported_sha256": "e900ba7624e531efaf826458ce50a04ade9541aca6436197185cd625cfa9b486"
+    },
+    {
+      "source": "custom_components/arbox/frontend/panel-journal.css",
+      "target": "custom_components/fizikal_companion/frontend/panel-journal.css",
+      "source_sha256": "f9533b8e4e608736b9a440cce8fa71adfb7cf277e236c258a73c7069825c75a7",
+      "ported_sha256": "f9533b8e4e608736b9a440cce8fa71adfb7cf277e236c258a73c7069825c75a7"
+    },
+    {
+      "source": "custom_components/arbox/frontend/panel-journal.js",
+      "target": "custom_components/fizikal_companion/frontend/panel-journal.js",
+      "source_sha256": "541b0a01ba0e5e23772b40f307f81e98644085224538233f6ccd4cc4ad714414",
+      "ported_sha256": "541b0a01ba0e5e23772b40f307f81e98644085224538233f6ccd4cc4ad714414"
+    },
+    {
+      "source": "custom_components/arbox/frontend/panel.js",
+      "target": "custom_components/fizikal_companion/frontend/panel.js",
+      "source_sha256": "2012e20bd8f1599f490f7faeed91be6c48cabe9cd1079d3ec1ac965ee7b114e6",
+      "ported_sha256": "c43e56a1a85503033eccc048e7fa4dec0c24402834040f3c7d56735edcb531fd"
+    },
+    {
+      "source": "custom_components/arbox/frontend/session-calendar.js",
+      "target": "custom_components/fizikal_companion/frontend/session-calendar.js",
+      "source_sha256": "c981b060a74bf4e2ea2be08216d0da7db49e6d2e080e64aa027aeeb95a305a4f",
+      "ported_sha256": "2cb401e638b831045426dd587ced047b647c846156efef66e969cc985bf4f189"
+    },
+    {
+      "source": "custom_components/arbox/manifest.json",
+      "target": "custom_components/fizikal_companion/manifest.json",
+      "source_sha256": "65b2bdece59469549078f6c40ce17804ee22a68294b05b78ef7bbf7cbd45e995",
+      "ported_sha256": "3eea3d525df343f03343dea831a44054246c092a6dcd037226ec9c609c6c2612"
+    },
+    {
+      "source": "custom_components/arbox/panel_api.py",
+      "target": "custom_components/fizikal_companion/panel_api.py",
+      "source_sha256": "da3535717c89c95ae01928e90da97980f744d6005ae8b6bad6eafd4c1e0a44b5",
+      "ported_sha256": "18177fae1fabddf6a74b602bb057418cdbc874aee61da4dd2ac609522b121772"
+    },
+    {
+      "source": "custom_components/arbox/sensor.py",
+      "target": "custom_components/fizikal_companion/sensor.py",
+      "source_sha256": "bcbfdc1a982ed585271a1eba6e98f0a8c1246e5effdb1391e9217c2eb23c82f9",
+      "ported_sha256": "a739f64c7b4306e393c5434f18698675f7a749fcdca46b4636dd00a557859d38"
+    },
+    {
+      "source": "custom_components/arbox/services.py",
+      "target": "custom_components/fizikal_companion/services.py",
+      "source_sha256": "77ed2c5f98fabe9c61b43c5a23f2a19727f01befd949cc58a0338e80860623d6",
+      "ported_sha256": "d206ce7c6c53bb282763faff816ee32982738359b9a9eff7f9d173b5091de822"
+    },
+    {
+      "source": "custom_components/arbox/services.yaml",
+      "target": "custom_components/fizikal_companion/services.yaml",
+      "source_sha256": "50b7d8899d5af674655dfbc375e5506a4acb7be28c698645dad68f27f4d8db52",
+      "ported_sha256": "a2d05803155b106976989150a9e4dc2d0aefc589069730cfdb6da8f119405981"
+    },
+    {
+      "source": "custom_components/arbox/translations/en.json",
+      "target": "custom_components/fizikal_companion/translations/en.json",
+      "source_sha256": "b22a19f5d5ba075b70128fb03250e3949e818d7407f6de8033f86961a3adff82",
+      "ported_sha256": "22e1485321774ba1577fade018c901270531dd6ef3ea2467af345641ad0e0813"
+    },
+    {
+      "source": "custom_components/arbox/translations/he.json",
+      "target": "custom_components/fizikal_companion/translations/he.json",
+      "source_sha256": "12e7760ac3776c2a0a681bd92ad1e72bd3dba78b52f46cf91a31cf02cbff23a8",
+      "ported_sha256": "00c660e2c85743a835be0dd8f12bcb37d94797333176a3bf0689be0b23905a51"
+    },
+    {
+      "source": "tests/ha/test_feedback.py",
+      "target": "tests/ha/test_feedback.py",
+      "source_sha256": "b7538ebde1f3035ec4b4c565db2fa691accabe30bd6f46cbbf88fbeb9aff4978",
+      "ported_sha256": "749c7d672bfc9fda669d282dc51c73c6dd5f6b1407bfe418590eb8b0c6581145"
+    },
+    {
+      "source": "tests/ha/test_feedback_websocket.py",
+      "target": "tests/ha/test_feedback_websocket.py",
+      "source_sha256": "6779f7dffad69c8b54abce712b6a6e6e990776ab922a90e02e160b11ad09251d",
+      "ported_sha256": "6be1569e04d595cf23135c08be63e095ec538766729e98e86aa475302ed250d8"
+    },
+    {
+      "source": "tests/ha/test_google_calendar.py",
+      "target": "tests/ha/test_google_calendar.py",
+      "source_sha256": "6f00b08d6c8addb13640d30655e354b9bfc8269aba806a0e0b02986d0dfdb724",
+      "ported_sha256": "74c96050590bd3d7105520f982443a807c38c8afed3b8d5a96b93a173b1c96cb"
+    },
+    {
+      "source": "tests/ha/test_notification_template.py",
+      "target": "tests/ha/test_notification_template.py",
+      "source_sha256": "6973b0ea37c848689600e3ebefbf554238480849ca85e7ded731771a75fa01ce",
+      "ported_sha256": "08f5d0e25f83535cd7f644cabc4539f8949299d7d686ff552960f7682695028a"
+    },
+    {
+      "source": "tests/ha/test_panel_api.py",
+      "target": "tests/ha/test_panel_api.py",
+      "source_sha256": "70234ec9445755939633ce29a048fda154694261eea5a2481f18faf33cb4f837",
+      "ported_sha256": "4f7fede4b6e1eac1d417d95253f4039616f128ecf80f6c5377600cf4e8d3e3c8"
+    },
+    {
+      "source": "tests/ha/test_panel_installation.py",
+      "target": "tests/ha/test_panel_installation.py",
+      "source_sha256": "e0951d5062bc447f392fc3f5513b983dca7f54625893d6f3bcc66f75d3ec9ba5",
+      "ported_sha256": "763e03921ed7b8fbe439099f0bc69bdb38b40cc53d4fd942e328f53d5f27fcd8"
+    },
+    {
+      "source": "dashboard/README.md",
+      "target": "dashboard/README.md",
+      "source_sha256": "bc7a8d52ee9feee5503d2480a24b36a5939b9e0ca4bbd4fba176cbaffa53b647",
+      "ported_sha256": "666a05d4b6b5df20277152c7ce56380e2191a33210e12fe44f9ad03aa3de15b1"
+    },
+    {
+      "source": "dashboard/arbox-callback-automation.yaml",
+      "target": "dashboard/fizikal_companion-callback-automation.yaml",
+      "source_sha256": "974277b2f86d9e2feb1c3aae66d89fc87e12da33bad15b2d42b0ad56af7ee908",
+      "ported_sha256": "2e1b4010993abf93dcfd51edd1a739378d4fe40616f897274eaba5f86f309fb0"
+    },
+    {
+      "source": "dashboard/arbox-notification-blueprint.yaml",
+      "target": "dashboard/fizikal_companion-notification-blueprint.yaml",
+      "source_sha256": "aa579959f5f3fa3593ea863a91839c13c2a456cea42ec400dca82d084b244a18",
+      "ported_sha256": "c684b919d470f95195a755204943ed5e770a49871377b86ae286cca27471a6f1"
+    },
+    {
+      "source": "dashboard/arbox-panel.md",
+      "target": "dashboard/fizikal_companion-panel.md",
+      "source_sha256": "fbf3e0b72f6dff9367745cd52c2b97a1fb404947ca1a7609a27f3cba5b413bc6",
+      "ported_sha256": "f98aa00601ab5ab38409ab8027dfdf991a24cb22308ef3b66e0958d3c1e8a1de"
+    },
+    {
+      "source": "dashboard/feedback-notifications.md",
+      "target": "dashboard/feedback-notifications.md",
+      "source_sha256": "edd0d5aa6067b74514b05b94d92df75b26d77c003268e8bf97e098b93e05a569",
+      "ported_sha256": "4630855f5b8b532c1115bf8258e44985762ca7e11025e6c5d5b3f1495b8130af"
+    }
+  ],
+  "routes": {
+    "fizikal-server/app/api.py": [
+      [
+        "delete",
+        "/automations/occurrences/{schedule_id}/skip"
+      ],
+      [
+        "delete",
+        "/journal/exercises/{exercise_id}"
+      ],
+      [
+        "delete",
+        "/rules/{rule_id}"
+      ],
+      [
+        "delete",
+        "/setup"
+      ],
+      [
+        "delete",
+        "/vacations/{vac_id}"
+      ],
+      [
+        "delete",
+        "/watchlist/{schedule_id}"
+      ],
+      [
+        "get",
+        "/calendar/event/{schedule_id}.ics"
+      ],
+      [
+        "get",
+        "/calendar/event/{schedule_id}/google"
+      ],
+      [
+        "get",
+        "/calendar/export"
+      ],
+      [
+        "get",
+        "/connections"
+      ],
+      [
+        "get",
+        "/events"
+      ],
+      [
+        "get",
+        "/facets"
+      ],
+      [
+        "get",
+        "/health"
+      ],
+      [
+        "get",
+        "/history"
+      ],
+      [
+        "get",
+        "/journal"
+      ],
+      [
+        "get",
+        "/journal/exercise-catalog"
+      ],
+      [
+        "get",
+        "/me"
+      ],
+      [
+        "get",
+        "/membership-policies"
+      ],
+      [
+        "get",
+        "/messages"
+      ],
+      [
+        "get",
+        "/panel/context"
+      ],
+      [
+        "get",
+        "/profile"
+      ],
+      [
+        "get",
+        "/quota"
+      ],
+      [
+        "get",
+        "/rules"
+      ],
+      [
+        "get",
+        "/schedule"
+      ],
+      [
+        "get",
+        "/schedule/{schedule_id}/attendees"
+      ],
+      [
+        "get",
+        "/schedule/{schedule_id}/cancellation"
+      ],
+      [
+        "get",
+        "/settings"
+      ],
+      [
+        "get",
+        "/studios"
+      ],
+      [
+        "get",
+        "/summary"
+      ],
+      [
+        "get",
+        "/vacations"
+      ],
+      [
+        "get",
+        "/watchlist"
+      ],
+      [
+        "post",
+        "/book"
+      ],
+      [
+        "post",
+        "/cancel"
+      ],
+      [
+        "post",
+        "/connections/discover"
+      ],
+      [
+        "post",
+        "/connections/enable"
+      ],
+      [
+        "post",
+        "/ha/callback"
+      ],
+      [
+        "post",
+        "/history/backfill"
+      ],
+      [
+        "post",
+        "/journal/exercise-catalog/{exercise_id}"
+      ],
+      [
+        "post",
+        "/journal/exercises"
+      ],
+      [
+        "post",
+        "/memberships/refresh"
+      ],
+      [
+        "post",
+        "/planning/{schedule_id}/confirm-change"
+      ],
+      [
+        "post",
+        "/planning/{schedule_id}/membership"
+      ],
+      [
+        "post",
+        "/planning/{schedule_id}/membership-options"
+      ],
+      [
+        "post",
+        "/planning/{schedule_id}/reconcile"
+      ],
+      [
+        "post",
+        "/refresh"
+      ],
+      [
+        "post",
+        "/rules"
+      ],
+      [
+        "post",
+        "/rules/{rule_id}/skip-period"
+      ],
+      [
+        "post",
+        "/settings"
+      ],
+      [
+        "post",
+        "/settings/test-digest"
+      ],
+      [
+        "post",
+        "/settings/test-journal/{channel}"
+      ],
+      [
+        "post",
+        "/settings/test-system/{level}"
+      ],
+      [
+        "post",
+        "/settings/test/{channel}"
+      ],
+      [
+        "post",
+        "/setup"
+      ],
+      [
+        "post",
+        "/standby"
+      ],
+      [
+        "post",
+        "/studios/preferences"
+      ],
+      [
+        "post",
+        "/studios/select"
+      ],
+      [
+        "post",
+        "/vacations"
+      ],
+      [
+        "post",
+        "/watchlist"
+      ],
+      [
+        "put",
+        "/automations/occurrences/{schedule_id}/skip"
+      ],
+      [
+        "put",
+        "/history/{schedule_id}/attendance"
+      ],
+      [
+        "put",
+        "/history/{schedule_id}/cancellation-reason"
+      ],
+      [
+        "put",
+        "/journal/{schedule_id}"
+      ],
+      [
+        "put",
+        "/membership-policies/{membership_id}"
+      ],
+      [
+        "put",
+        "/watchlist/{schedule_id}/membership"
+      ]
+    ],
+    "fizikal-server/app/feedback_form.py": [
+      [
+        "get",
+        ""
+      ],
+      [
+        "put",
+        ""
+      ]
+    ],
+    "fizikal-server/app/google_calendar_api.py": [
+      [
+        "get",
+        "/callback"
+      ],
+      [
+        "get",
+        "/start"
+      ],
+      [
+        "get",
+        "/status"
+      ],
+      [
+        "post",
+        "/connect"
+      ],
+      [
+        "post",
+        "/credentials"
+      ],
+      [
+        "post",
+        "/disconnect"
+      ],
+      [
+        "post",
+        "/enable"
+      ],
+      [
+        "post",
+        "/pause"
+      ],
+      [
+        "post",
+        "/preferences"
+      ],
+      [
+        "post",
+        "/recover"
+      ],
+      [
+        "post",
+        "/redirect"
+      ],
+      [
+        "post",
+        "/sync"
+      ]
+    ],
+    "fizikal-server/app/main.py": [
+      [
+        "get",
+        "/"
+      ],
+      [
+        "get",
+        "/feedback"
+      ],
+      [
+        "get",
+        "/{page}"
+      ]
+    ],
+    "fizikal-server/app/view_api.py": [
+      [
+        "delete",
+        ""
+      ],
+      [
+        "get",
+        ""
+      ],
+      [
+        "get",
+        ""
+      ],
+      [
+        "get",
+        "/{section}"
+      ],
+      [
+        "post",
+        ""
+      ]
+    ]
+  }
+}

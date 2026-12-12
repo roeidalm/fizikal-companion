@@ -1,0 +1,239 @@
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: read
+jobs:
+  validate:
+    uses: ./.github/workflows/check.yml
+  build:
+    if: startsWith(github.ref, 'refs/tags/v')
+    name: build (${{ matrix.arch }})
+    needs: validate
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - arch: amd64
+            platform: linux/amd64
+            runner: ubuntu-24.04
+          - arch: arm64
+            platform: linux/arm64
+            runner: ubuntu-24.04-arm
+    runs-on: ${{ matrix.runner }}
+    permissions:
+      contents: read
+      packages: write     # push to ghcr.io
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+
+      - name: Validate release version
+        run: python3 scripts/package_release.py --version "$GITHUB_REF_NAME"
+
+      - id: provenance
+        name: Read immutable source provenance
+        run: |
+          revision=$(git rev-parse HEAD)
+          [[ "$revision" =~ ^[0-9a-f]{40}$ ]]
+          source_date=$(git show -s --format=%cI HEAD)
+          printf 'revision=%s\n' "$revision" >> "$GITHUB_OUTPUT"
+          printf 'source_date=%s\n' "$source_date" >> "$GITHUB_OUTPUT"
+
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4
+
+      - uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - id: meta
+        uses: docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302 # v6
+        with:
+          images: ghcr.io/${{ github.repository_owner }}/fizikal-companion
+          tags: |
+            type=semver,pattern={{version}}
+            type=raw,value=latest
+
+      - id: build
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7
+        with:
+          context: .
+          file: fizikal-server/Dockerfile
+          target: runtime
+          provenance: mode=max
+          sbom: true
+          platforms: ${{ matrix.platform }}
+          build-args: |
+            BUILD_VERSION=${{ github.ref_name }}
+            BUILD_REVISION=${{ steps.provenance.outputs.revision }}
+            BUILD_SOURCE_DATE=${{ steps.provenance.outputs.source_date }}
+            BUILD_SOURCE_REPOSITORY=https://github.com/${{ github.repository }}
+            BUILD_REVISION_URL=https://github.com/${{ github.repository }}/commit/${{ steps.provenance.outputs.revision }}
+            BUILD_RELEASE_URL=https://github.com/${{ github.repository }}/releases/tag/${{ github.ref_name }}
+            BUILD_IMAGE=ghcr.io/${{ github.repository_owner }}/fizikal-companion:${{ steps.meta.outputs.version }}
+            BUILD_RUN_URL=https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          labels: ${{ steps.meta.outputs.labels }}
+          outputs: type=image,name=ghcr.io/${{ github.repository_owner }}/fizikal-companion,push-by-digest=true,name-canonical=true,push=true
+          cache-from: type=gha,scope=runtime-${{ matrix.arch }}
+          cache-to: type=gha,mode=max,scope=runtime-${{ matrix.arch }}
+
+      # Each native runner pushes an untagged, content-addressed image. The
+      # final job combines these two digests into the tagged OCI index.
+      - name: Export image digest
+        env:
+          DIGEST: ${{ steps.build.outputs.digest }}
+        run: |
+          digest="${DIGEST#sha256:}"
+          [[ "$digest" =~ ^[0-9a-f]{64}$ ]]
+          mkdir -p "$RUNNER_TEMP/digests"
+          touch "$RUNNER_TEMP/digests/$digest"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: digests-${{ matrix.arch }}
+          path: ${{ runner.temp }}/digests/*
+          if-no-files-found: error
+          retention-days: 1
+
+  merge:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write     # tag the two images in ghcr.io
+    # Actions are pinned to commit SHAs, not tags. This job holds
+    # contents:write and packages:write, and a tag is mutable: whoever can
+    # move it can push an image that every deployment pulls as :latest.
+    # Renovate keeps the SHAs current (helpers:pinGitHubActionDigests).
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          path: ${{ runner.temp }}/digests
+          pattern: digests-*
+          merge-multiple: true
+
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4
+
+      - uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - id: meta
+        uses: docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302 # v6
+        with:
+          images: ghcr.io/${{ github.repository_owner }}/fizikal-companion
+          tags: |
+            type=semver,pattern={{version}}
+            type=raw,value=latest
+
+      - name: Create and verify the multi-platform image
+        env:
+          IMAGE: ghcr.io/${{ github.repository_owner }}/fizikal-companion
+          TAGS: ${{ steps.meta.outputs.tags }}
+          VERSION: ${{ steps.meta.outputs.version }}
+        working-directory: ${{ runner.temp }}/digests
+        run: |
+          mapfile -t digests < <(find . -maxdepth 1 -type f -printf '%f\n' | sort)
+          [[ "${#digests[@]}" -eq 2 ]]
+
+          tag_args=()
+          while IFS= read -r tag; do
+            [[ -n "$tag" ]] && tag_args+=(--tag "$tag")
+          done <<< "$TAGS"
+
+          sources=()
+          for digest in "${digests[@]}"; do
+            [[ "$digest" =~ ^[0-9a-f]{64}$ ]]
+            sources+=("${IMAGE}@sha256:${digest}")
+          done
+
+          docker buildx imagetools create "${tag_args[@]}" "${sources[@]}"
+          docker buildx imagetools inspect --raw "${IMAGE}:${VERSION}" | python3 -c '
+          import json, sys
+          index = json.load(sys.stdin)
+          actual = {
+              (item["platform"]["os"], item["platform"]["architecture"])
+              for item in index["manifests"]
+              if item.get("platform", {}).get("os") == "linux"
+          }
+          expected = {("linux", "amd64"), ("linux", "arm64")}
+          if actual != expected:
+              raise SystemExit(f"unexpected image platforms: {sorted(actual)}")
+          print("verified platforms: linux/amd64, linux/arm64")
+          '
+
+  verify-published:
+    name: Published image (${{ matrix.arch }})
+    needs: merge
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - arch: amd64
+            runner: ubuntu-24.04
+          - arch: arm64
+            runner: ubuntu-24.04-arm
+    runs-on: ${{ matrix.runner }}
+    permissions:
+      contents: read
+      packages: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Pull release and run complete demo flow
+        env:
+          IMAGE: ghcr.io/${{ github.repository }}
+          REVISION: ${{ github.sha }}
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          docker pull "${IMAGE}:${version}"
+          docker volume create companion-published-data
+          docker run --detach --name companion-published --network none --read-only \
+            --cap-drop ALL --security-opt no-new-privileges --tmpfs /tmp \
+            --mount source=companion-published-data,target=/data "${IMAGE}:${version}"
+          docker exec -i companion-published python - --version "$version" --revision "$REVISION" < scripts/container_smoke.py
+          docker restart companion-published
+          docker exec -i companion-published python - --resume --version "$version" --revision "$REVISION" < scripts/container_smoke.py
+      - name: Clean test data
+        if: always()
+        run: |
+          docker rm --force companion-published 2>/dev/null || true
+          docker volume rm companion-published-data 2>/dev/null || true
+  release:
+    name: GitHub release and integration package
+    needs: verify-published
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Package reviewed release files
+        run: python3 scripts/package_release.py --version "$GITHUB_REF_NAME"
+      - uses: softprops/action-gh-release@79ade1b0108a09296cab4edce196ffe93c37fbdc # v3
+        with:
+          body_path: .local/release/release-notes.md
+          generate_release_notes: false
+          fail_on_unmatched_files: true
+          files: |
+            .local/release/fizikal_companion.zip
+            .local/release/docker-compose.yml
+            .local/release/SHA256SUMS

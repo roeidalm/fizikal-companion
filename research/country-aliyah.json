@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-11",
+  "app_store_id": "6445895450",
+  "display_name": "קאנטרי העלייה",
+  "source": "https://apps.apple.com/ma/app/id6445895450",
+  "observations": {
+    "publisher": "Physical Technologies LTD",
+    "copyright_organization": "Fizikal Technologies LTD",
+    "privacy_policy_host": "api.fizikal.co.il"
+  },
+  "conclusion": "Public listing supports the Fizikal vendor association.",
+  "authority": "public-app-store-metadata",
+  "installed_artifact_found_in_top_level_applications": false,
+  "binary_analyzed": false,
+  "api_contract_equivalence_verified": false,
+  "provider_organization_id": null,
+  "provider_company_id": null,
+  "provider_branch_id": null,
+  "limitations": [
+    "A shared publisher and policy domain do not establish identical API versions or account contexts.",
+    "The installed-app search was bounded to human-readable names in /Applications, not every device or installation location.",
+    "The demo connection uses invented data and no real provider context IDs."
+  ]
+}

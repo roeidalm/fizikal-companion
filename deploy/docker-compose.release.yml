@@ -1,0 +1,22 @@
+name: fizikal-companion
+services:
+  fizikal-server:
+    image: ${FIZIKAL_IMAGE:-ghcr.io/roeidalm/fizikal-companion:0.3.0}
+    ports:
+      - "127.0.0.1:8188:8000"
+    environment:
+      FIZIKAL_MODE: demo
+      DATA_DIR: /data
+      TZ: Asia/Jerusalem
+    volumes:
+      - companion-data:/data
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  companion-data:

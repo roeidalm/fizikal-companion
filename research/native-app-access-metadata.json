@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "source": "passive-macos-application-logs",
+  "window": {
+    "start": "2026-12-11 16:20:40",
+    "end": "2026-12-11 16:20:50",
+    "timezone": "host-local"
+  },
+  "subject": {
+    "bundle_identifier": "il.co.HolmesPlace.iPhoneApp",
+    "version": "70.0.12133",
+    "runner_sha256": "6a614cbf2a1777401600938d34e60c2980525b25736e17b044b56f8d230015c0",
+    "app_code_sha256": "1ae941d0820cca925a8ea10c57def682b921721afe638fc57a2b904ea23e96fe",
+    "matches_installed_artifacts": true
+  },
+  "rows_examined": 577,
+  "rows_excluded": 575,
+  "observations": [
+    {
+      "timestamp": "2026-12-11 16:20:46.962453+0200",
+      "endpoints": [
+        {
+          "origin": "https://api.fizikal.co.il",
+          "path": "/app/v1/login/languages",
+          "query_keys": []
+        }
+      ],
+      "method_candidates": [
+        "GET"
+      ],
+      "http_status_candidates": [
+        200
+      ],
+      "app_attestation_flag_values": [],
+      "response_field_names_seen": [
+        "data",
+        "id",
+        "language",
+        "name",
+        "success"
+      ]
+    },
+    {
+      "timestamp": "2026-12-11 16:20:47.102620+0200",
+      "endpoints": [
+        {
+          "origin": "https://api.fizikal.co.il",
+          "path": "/app/v1/login/CompanyBranchInfo",
+          "query_keys": [
+            "OrganizationId",
+            "branchId",
+            "companyId"
+          ]
+        }
+      ],
+      "method_candidates": [
+        "GET"
+      ],
+      "http_status_candidates": [
+        200
+      ],
+      "app_attestation_flag_values": [
+        false
+      ],
+      "response_field_names_seen": [
+        "androidMinimumVersion",
+        "checkAppAttestation",
+        "data",
+        "iosAppleId",
+        "iosMinimumVersion",
+        "mainColor",
+        "success"
+      ]
+    }
+  ],
+  "raw_messages_retained": false,
+  "query_values_retained": false,
+  "credential_values_retained": false,
+  "limitations": [
+    "These are application-reported diagnostics, not a wire capture.",
+    "Coverage is limited to one process, time window and selected metadata paths.",
+    "HTTP candidates and flag values are projected from log text, not a full parsed response.",
+    "A startup flag does not establish authenticated endpoint enforcement or account permissions.",
+    "Matching file digests are not an atomic operating-system process-image attestation."
+  ]
+}

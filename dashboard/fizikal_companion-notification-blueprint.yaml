@@ -1,0 +1,39 @@
+blueprint:
+  name: Fizikal — phone notifications
+  description: >-
+    Forward Fizikal webhook notifications and their buttons to the Home Assistant
+    Companion app. Supports both the HA-hosted feedback panel and direct Fizikal
+    links. For HA-hosted feedback, update the Fizikal integration to 2.9.0+,
+    restart HA, and enable and save Open feedback inside Home Assistant in
+    Fizikal settings. Direct links require a phone-reachable Fizikal Server URL.
+    Other booking action buttons
+    still need the callback automation documented in fizikal_companion-callback-automation.yaml.
+  domain: automation
+  input:
+    webhook_id:
+      name: Private webhook ID
+      description: Choose a long random value. Use this same ID in the Fizikal HA webhook URL.
+      selector:
+        text:
+    notify_service:
+      name: Phone notification action
+      description: "For example: notify.mobile_app_my_iphone"
+      selector:
+        text:
+trigger:
+  - platform: webhook
+    webhook_id: !input webhook_id
+    allowed_methods: [POST]
+    local_only: true
+condition: []
+action:
+  - service: !input notify_service
+    data:
+      title: "{{ trigger.json.title | default('Fizikal') }}"
+      message: "{{ trigger.json.message }}"
+      data: >-
+        {% set payload = dict(actions=trigger.json.actions | default([])) %}
+        {{ dict(payload, tag=trigger.json.tag, alert_once=trigger.json.alert_once | default(false))
+           if trigger.json.tag is defined else payload }}
+mode: queued
+max: 10

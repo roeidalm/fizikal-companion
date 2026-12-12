@@ -1,0 +1,20 @@
+{
+  "domain": "fizikal_companion",
+  "name": "Fizikal Companion",
+  "version": "0.3.0",
+  "documentation": "https://github.com/roeidalm/fizikal-companion",
+  "issue_tracker": "https://github.com/roeidalm/fizikal-companion/issues",
+  "requirements": [],
+  "codeowners": [
+    "@roeidalm"
+  ],
+  "dependencies": [
+    "frontend",
+    "http",
+    "websocket_api",
+    "panel_custom"
+  ],
+  "integration_type": "hub",
+  "iot_class": "local_polling",
+  "config_flow": true
+}

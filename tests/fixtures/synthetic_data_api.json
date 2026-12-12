@@ -1,0 +1,99 @@
+{
+  "provenance": "Synthetic examples based on recovered model keys. Not captured server responses. Dates, IDs, status codes and values are invented solely for local tests.",
+  "schedule": {
+    "success": true,
+    "data": {
+      "noResultsText": "",
+      "list": [
+        {
+          "id": 701,
+          "dateRequest": "2030-03-29T08:15:00+03:00",
+          "description": "שיעור לדוגמה",
+          "startTime": "08:15",
+          "maxParticipants": 20,
+          "totalParticipants": 0,
+          "registrationId": 9001,
+          "contractId": 201,
+          "purchaseId": 301,
+          "customerStatusId": 999,
+          "action": {"unknownFutureAction": true},
+          "registrationStart": "provider-specific-window",
+          "serverDateTime": "provider-specific-clock",
+          "isSeatsSelectionAvailable": true
+        },
+        {
+          "id": 701,
+          "dateRequest": "2030-03-30T08:15:00+03:00",
+          "description": "שיעור לדוגמה",
+          "registrationId": 0
+        }
+      ]
+    }
+  },
+  "memberships": {
+    "success": true,
+    "data": {
+      "NoResultsText": "",
+      "list": [
+        {
+          "contractId": 201,
+          "purchaseId": 301,
+          "title": "כרטיסייה לדוגמה",
+          "entries": 10,
+          "entriesLeft": 0,
+          "price": "100.00",
+          "statusId": 999,
+          "statusDescription": "מצב לא ממופה",
+          "actions": [{"unknownFutureAction": true}]
+        },
+        {
+          "contractId": 201,
+          "purchaseId": 302,
+          "title": "מנוי נוסף לדוגמה"
+        }
+      ]
+    }
+  },
+  "details": {
+    "success": true,
+    "data": {
+      "class": {"id": 701, "dateRequest": "2030-03-29T08:15:00+03:00"},
+      "description": "פרטים לדוגמה",
+      "duration": 45,
+      "requiredEquipments": [],
+      "participants": [],
+      "serverDateTime": "provider-specific-clock"
+    }
+  },
+  "seats": {
+    "success": true,
+    "data": {
+      "imageUrl": null,
+      "image": null,
+      "seatsList": [
+        {"id": 41, "name": "A", "isAvailable": true},
+        {"id": 42, "name": "B", "isAvailable": false},
+        {"id": 43, "name": "C"}
+      ]
+    }
+  },
+  "tickets": {
+    "success": true,
+    "data": {
+      "List": [
+        {"Name": "דוגמה", "ContractId": 201, "PurchaseId": 301, "Entries": 10, "LeftEntries": 0},
+        {"name": "דוגמה נוספת", "contractId": 201, "purchaseId": 302}
+      ],
+      "NoResultText": ""
+    }
+  },
+  "mutation": {
+    "success": true,
+    "data": {
+      "Class": {"id": 701, "dateRequest": "2030-03-29T08:15:00+03:00", "customerStatusId": 999},
+      "ActionStatus": 999,
+      "RegistrationId": 9001,
+      "Message": "תשובת בדיקה בלבד"
+    }
+  }
+}

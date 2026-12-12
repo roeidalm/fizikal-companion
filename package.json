@@ -1,0 +1,10 @@
+{
+  "name": "fizikal-companion-ui",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=20"},
+  "scripts": {
+    "check": "node --test fizikal-server/tests/*.cjs",
+    "test": "node --test fizikal-server/tests/*.cjs"
+  }
+}

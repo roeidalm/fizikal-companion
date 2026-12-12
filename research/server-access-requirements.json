@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "purpose": "Internal planning requirements, not a vendor-issued API contract",
+  "current_state": "server_access_not_confirmed",
+  "native_app_startup": {
+    "source": "native-app-access-metadata.json",
+    "metadata_responses_reported": [200, 200],
+    "app_attestation_flag_in_initial_context": false,
+    "authenticated_account_actions_verified": false
+  },
+  "vendor_confirmations_needed": {
+    "private_member_integration_supported": null,
+    "club_operator_approval_required": null,
+    "documented_server_api_base": null,
+    "credential_or_delegation_model": null,
+    "gateway_registration_for_server_client": null,
+    "attestation_policy_for_server_client": null,
+    "sandbox_and_test_identity": null,
+    "scoped_schedule_booking_cancel_waitlist_permissions": null,
+    "rate_limits_and_event_delivery_contract": null
+  },
+  "local_preparation_possible_without_phone": [
+    "provider-neutral account and branch context",
+    "opaque credential provider interface",
+    "read-only response normalization from approved fixtures",
+    "explicit challenge, reauthentication and access-denied states",
+    "journal, local calendar, notifications and Home Assistant interface"
+  ],
+  "upstream_identifiers_and_credential_values": "not included",
+  "readiness_conclusion": "Native startup works; this does not establish supported unattended server access."
+}

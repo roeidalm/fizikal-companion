@@ -1,0 +1,618 @@
+{
+  "schema_version": 1,
+  "analysis_kind": "static-selected-ascii-literals",
+  "app": {
+    "bundle_identifier": "il.co.HolmesPlace.iPhoneApp",
+    "version": "70.0.12133",
+    "build": "41",
+    "info_plist_sha256": "613f7d6669e9e45240e72a8cf837bed0d0ecb2eab1322992945a88e20f033f28",
+    "binary_relative_path": "Frameworks/App.framework/App",
+    "binary_sha256": "1ae941d0820cca925a8ea10c57def682b921721afe638fc57a2b904ea23e96fe",
+    "binary_bytes": 12156224
+  },
+  "base_url_candidates": [
+    {
+      "file_offset": "0x9f47a0",
+      "literal": "https://api.fizikal.co.il/app/v12"
+    }
+  ],
+  "path_candidates": [
+    {
+      "file_offset": "0x89b750",
+      "literal": "/classes/registration/multiticketsform?classId=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x89db60",
+      "literal": "/branch/menulinks",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x8a9790",
+      "literal": "/recovery/registration/remove",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x8ac590",
+      "literal": "/classes/reminders/remove?id=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x8ae930",
+      "literal": "/classes/replaceclassesform?date=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x8af080",
+      "literal": "login/resending",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x8b6ac0",
+      "literal": "/classes/replaceclass",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x8bf7b0",
+      "literal": "/classes/waitinglist/remove",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x8c0160",
+      "literal": "/purchases/qrcheckstatus?ContractId=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x8c6a90",
+      "literal": "/purchases/search",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x8d7000",
+      "literal": "login/authentication",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x8d7c70",
+      "literal": "/recovery/registration/add",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x8d7d30",
+      "literal": "/customer/addUpdatePushId",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x8d90b0",
+      "literal": "/login/Verification?verificationCode=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x8db740",
+      "literal": "/purchases/cancelationform?contractId=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x8dcc00",
+      "literal": "/purchases/qrlist?ContractId=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x8ef060",
+      "literal": "/recovery/upcoming",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x8f3e90",
+      "literal": "/customer/unreadQuantities",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x8f7aa0",
+      "literal": "/login/Token",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x8fdfb0",
+      "literal": "/customer/replaceBranch?loginCustomerId=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x8ff310",
+      "literal": "/branch/hotupdates?pageNum=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x906d10",
+      "literal": "/customer/entrances?pageNum=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x90a0c0",
+      "literal": "login/Authentication",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x914550",
+      "literal": "/branch/messages?pageNum=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x9156b0",
+      "literal": "/customer/pushes?pageNum=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x9185d0",
+      "literal": "/purchases/renewForm?contractId=2",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x91ee30",
+      "literal": "login/companyBranchInfo",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x927900",
+      "literal": "login/Resending",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x931060",
+      "literal": "/classes/waitinglist/add?classId=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x935720",
+      "literal": "/login/Authentication?OrganizationId=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x94d390",
+      "literal": "/login/CompanyBranchInfo?companyId=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x94f8d0",
+      "literal": "/purchases/freeze?contractId=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x95c530",
+      "literal": "/recovery/details",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x967ae0",
+      "literal": "login/verification",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x96de10",
+      "literal": "/recovery/qr",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x97e220",
+      "literal": "/login/languages2",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x987f90",
+      "literal": "/classes/schedule/banner",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x98b3d0",
+      "literal": "/login/Resending?OrganizationId=2",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x99b460",
+      "literal": "/purchases/changePlanform?contractId=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x99f680",
+      "literal": "/branch/details",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x9a2710",
+      "literal": "/recovery/qr/status",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x9b4a20",
+      "literal": "/purchases/changeCreditCardResult?transactionId=2",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x9b5b00",
+      "literal": "/customer/personalDetails/view",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x9bf4e0",
+      "literal": "/purchases/freezeform?contractId=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x9cdee0",
+      "literal": "/customer/moreCustomers",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x9d08d0",
+      "literal": "/classes/registration/multiticketadd",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x9d4cc0",
+      "literal": "/recovery/slots",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x9d9900",
+      "literal": "/classes/favorites/view",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x9e3ef0",
+      "literal": "/branch/contactus",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x9e41a0",
+      "literal": "/branch/iconlinks",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x9eeac0",
+      "literal": "/purchases/changeCreditCardForm?contractId=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x9ef980",
+      "literal": "/classes/schedule/filter",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x9f0ec0",
+      "literal": "/purchases/cancelation?contractId=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x9f2ed0",
+      "literal": "/classes/registration/add?contractId=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x9f33a0",
+      "literal": "/classes/registration/seatsform?classId=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x9f7fc0",
+      "literal": "/recovery/history",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x9f9be0",
+      "literal": "/classes/upcoming/search?pageNum=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0x9ff0e0",
+      "literal": "/customer/addUpdateCars",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0xa006b0",
+      "literal": "/classes/reminders/add?id=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0xa03ea0",
+      "literal": "/classes/registration/remove",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0xa132a0",
+      "literal": "/classes/schedule/",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0xa13810",
+      "literal": "/classes/customer/entry",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0xa19270",
+      "literal": "/customer/addUpdatePushId?sourceId=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0xa19b10",
+      "literal": "login/Verification",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0xa248c0",
+      "literal": "/classes/favorites/AddRemove?classId=",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0xa2d0c0",
+      "literal": "/recovery/groups2",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0xa31410",
+      "literal": "/customer/moreBranches",
+      "http_method": null,
+      "runtime_verified": false
+    },
+    {
+      "file_offset": "0xa41bb0",
+      "literal": "/classes/details?id=",
+      "http_method": null,
+      "runtime_verified": false
+    }
+  ],
+  "query_fragments": [
+    {
+      "file_offset": "0x8ab6a0",
+      "literal": "&reasonId="
+    },
+    {
+      "file_offset": "0x8c1310",
+      "literal": "&refContractId="
+    },
+    {
+      "file_offset": "0x8d3e90",
+      "literal": "&branchId="
+    },
+    {
+      "file_offset": "0x8f0f80",
+      "literal": "&seatId="
+    },
+    {
+      "file_offset": "0x8f6250",
+      "literal": "&OrganizationId=2"
+    },
+    {
+      "file_offset": "0x900dd0",
+      "literal": "&authenticationTypeId="
+    },
+    {
+      "file_offset": "0x901290",
+      "literal": "&loginCompanyId=2"
+    },
+    {
+      "file_offset": "0x91e900",
+      "literal": "&accessToCustomerId="
+    },
+    {
+      "file_offset": "0x931640",
+      "literal": "&classDate="
+    },
+    {
+      "file_offset": "0x9373a0",
+      "literal": "&accessToCompanyId="
+    },
+    {
+      "file_offset": "0x9447f0",
+      "literal": "&id="
+    },
+    {
+      "file_offset": "0x957a80",
+      "literal": "&classId="
+    },
+    {
+      "file_offset": "0x9656c0",
+      "literal": "&Id="
+    },
+    {
+      "file_offset": "0x96a660",
+      "literal": "&companyId="
+    },
+    {
+      "file_offset": "0x96f890",
+      "literal": "&accessToBranchId="
+    },
+    {
+      "file_offset": "0x985fb0",
+      "literal": "&fromDate="
+    },
+    {
+      "file_offset": "0x9db9d0",
+      "literal": "&customerId="
+    },
+    {
+      "file_offset": "0x9e9870",
+      "literal": "&toDate="
+    },
+    {
+      "file_offset": "0xa0cf30",
+      "literal": "&loginBranchId="
+    },
+    {
+      "file_offset": "0xa3bcb0",
+      "literal": "&pageSize="
+    }
+  ],
+  "selected_marker_names": [
+    {
+      "file_offset": "0x895a50",
+      "literal": "x-firebase-appcheck"
+    },
+    {
+      "file_offset": "0x8a0580",
+      "literal": "registrationStart"
+    },
+    {
+      "file_offset": "0x8ae7e0",
+      "literal": "registrationId"
+    },
+    {
+      "file_offset": "0x8bd230",
+      "literal": "warmUpAppCheck"
+    },
+    {
+      "file_offset": "0x8bddc0",
+      "literal": "customerId"
+    },
+    {
+      "file_offset": "0x8c0fd0",
+      "literal": "verifyOtp"
+    },
+    {
+      "file_offset": "0x8df150",
+      "literal": "registrationStartMinutesTimer"
+    },
+    {
+      "file_offset": "0x8ec270",
+      "literal": "branchId"
+    },
+    {
+      "file_offset": "0x8ec360",
+      "literal": "tryAutoLogin"
+    },
+    {
+      "file_offset": "0x905e90",
+      "literal": "Bearer "
+    },
+    {
+      "file_offset": "0x93e260",
+      "literal": "RegistrationId"
+    },
+    {
+      "file_offset": "0x9415a0",
+      "literal": "seatId"
+    },
+    {
+      "file_offset": "0x963780",
+      "literal": "requiresRecaptcha"
+    },
+    {
+      "file_offset": "0x968900",
+      "literal": "X-Firebase-AppCheck"
+    },
+    {
+      "file_offset": "0x996520",
+      "literal": "cancellationInfo2"
+    },
+    {
+      "file_offset": "0x9a89a0",
+      "literal": "classId"
+    },
+    {
+      "file_offset": "0x9b78a0",
+      "literal": "refreshToken"
+    },
+    {
+      "file_offset": "0x9bd050",
+      "literal": "organizationId"
+    },
+    {
+      "file_offset": "0x9c5e20",
+      "literal": "companyId"
+    },
+    {
+      "file_offset": "0x9f36b0",
+      "literal": "isRegistered"
+    },
+    {
+      "file_offset": "0x9f3d70",
+      "literal": "Authorization"
+    },
+    {
+      "file_offset": "0xa0e5a0",
+      "literal": "customerWaitingListPosition"
+    },
+    {
+      "file_offset": "0xa35080",
+      "literal": "accessToken"
+    },
+    {
+      "file_offset": "0xa3e290",
+      "literal": "contractId"
+    }
+  ],
+  "fizikal_package_uri_count": 193,
+  "limitations": [
+    "Strings may be unused, partial, duplicated, or contain runtime suffixes.",
+    "No HTTP methods, payloads, headers, or path composition are established.",
+    "No app execution, login, server request, or decompilation was performed.",
+    "App Check and reCAPTCHA markers do not prove server enforcement.",
+    "ASCII scanning misses UTF-16, computed, encoded, and non-ASCII strings.",
+    "An exhausted scan does not establish a complete application inventory."
+  ]
+}

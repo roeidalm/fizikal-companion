@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "static-data-api-evidence-index",
+  "evidence_id": "ev_655376c5f001387e370da97e180f7bc604d9323fb87fbd01bb434c85fa927679",
+  "evidence_bundle_local": ".local/data-api/rea-data-api-evidence.json",
+  "meaning": "REA captured the offline inspection script, not authenticated app API traffic.",
+  "exit": {
+    "code": 0,
+    "signal": 0,
+    "reason": "exited"
+  },
+  "truncated": false,
+  "raw_stdout_bytes": 12087,
+  "observed_files": [
+    {
+      "path": "root_0:.",
+      "sha256": "783d4ffae052f52f3ffd44b902d6b62549d67133bd0db7737c04488f3488678a",
+      "status": "unchanged",
+      "selected_file": "scripts/inspect_data_api.py"
+    },
+    {
+      "path": "root_1:.",
+      "sha256": "c8501b75c9c12c1e2ac84e616e5653dc89d04603146293b914c78d2696049813",
+      "status": "unchanged",
+      "selected_file": "scripts/inspect_auth_snapshot.py"
+    },
+    {
+      "path": "root_2:.",
+      "sha256": "e43af191203472d1d1877083026b13df8f7cd1d8bc2430033ac60d0cf70fc449",
+      "status": "unchanged",
+      "selected_file": ".local/tools/dae-0.1.17"
+    },
+    {
+      "path": "root_3:.",
+      "sha256": "1ae941d0820cca925a8ea10c57def682b921721afe638fc57a2b904ea23e96fe",
+      "status": "unchanged",
+      "selected_file": "/Applications/Holmes Place.app/Wrapper/Runner.app/Frameworks/App.framework/App"
+    }
+  ],
+  "limitations": [
+    "The executable digest is a prelaunch file sample; matching path metadata immediately after spawn does not prove an atomic operating-system image binding.",
+    "Process trees are sampled and may omit short-lived descendants.",
+    "The target runs as the capture PTY session leader; still-running children in its foreground process group receive terminal SIGHUP when it exits unless they leave the group or ignore SIGHUP.",
+    "Filesystem observations are before/after snapshots, not syscall traces.",
+    "Inherited host environment variables are not recorded and may affect results."
+  ],
+  "contract_validation": "not_runtime_verified",
+  "booking_unknown_revision": 2
+}
