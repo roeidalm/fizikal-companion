@@ -1,7 +1,7 @@
 name: fizikal-companion
 services:
   fizikal-server:
-    image: ${FIZIKAL_IMAGE:-ghcr.io/roeidalm/fizikal-companion:0.3.0}
+    image: ${FIZIKAL_IMAGE:-ghcr.io/roeidalm/fizikal-companion:0.3.1}
     ports:
       - "127.0.0.1:8188:8000"
     environment:

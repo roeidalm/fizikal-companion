@@ -18,7 +18,7 @@ ADAPTATIONS = {
     "fizikal-server/frontend/app.js": "Clear journal immediately on club change, ignore stale reads, and block actions during switching; regressions added",
     "fizikal-server/frontend/release-notes.json": "Fizikal's own version history; source release history retained only as a test fixture",
     "fizikal-server/tests/test_release_notes.cjs": "Run unchanged release-history assertions against the original fixture",
-    "custom_components/fizikal_companion/manifest.json": "Independent project version 0.3.0",
+    "custom_components/fizikal_companion/manifest.json": "Independent project release version",
     "fizikal-server/Dockerfile": "Root build context includes shared native contracts",
     "fizikal-server/tests/test_cancellation_flow.py": "Mock canonical cancellation decisions instead of Arbox HTTP paths and 513 interpretation",
     "fizikal-server/tests/google_calendar.cjs": "Synthetic Google project ID remains valid after branding",

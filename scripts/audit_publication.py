@@ -26,8 +26,16 @@ RULES = {
     "credential_literal": re.compile(
         r"(?i)(?:access[_-]?token|refresh[_-]?token|api[_-]?key|password)\s*[\"']?\s*[:=]\s*[\"']([^\"'\n]{16,})[\"']"),
 }
-SAFE_EMAILS = {"support@fizikal.co.il", "sales@fizikal.co.il"}
+SAFE_EMAILS = {"support@fizikal.co.il", "sales@fizikal.co.il",
+               "noreply@github.com",
+               "29139614+renovate[bot]@users.noreply.github.com"}
 SAFE_FIELD_LABELS = {"Companion API key"}
+PUBLIC_COMMIT_IDENTITIES = {
+    "Fizikal Companion contributors <maintainers@example.invalid>",
+    # Verified GitHub App identity; a public service address, not a member's email.
+    "renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+    "GitHub <noreply@github.com>",
+}
 
 
 def runtime_path(relative: str) -> bool:
@@ -107,8 +115,7 @@ def audit(root: Path, *, history: bool = True) -> dict:
                 blobs += 1
                 history_findings.extend(scan_text(content.decode("utf-8", errors="replace"), f"{oid}:{path}"))
         identities = set(git(root, "log", "--all", "--format=%an <%ae>%n%cn <%ce>").decode().splitlines())
-        personal = [identity for identity in identities
-                    if identity != "Fizikal Companion contributors <maintainers@example.invalid>"]
+        personal = [identity for identity in identities if identity not in PUBLIC_COMMIT_IDENTITIES]
         if personal:
             history_findings.append({"rule": "author_metadata_requires_review", "location": "git-history",
                                      "identity_count": len(personal)})

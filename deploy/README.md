@@ -1,6 +1,6 @@
 # Container deployment and releases
 
-The initial public release is **0.3.0**. It runs the complete application using
+The initial public release is **0.3.1**. It runs the complete application using
 synthetic demo clubs. Live Fizikal authentication and native account actions
 remain unavailable. No provider credentials are required to evaluate it.
 
@@ -15,7 +15,7 @@ docker compose -f docker-compose.yml pull
 docker compose -f docker-compose.yml up -d
 ```
 
-The image is `ghcr.io/roeidalm/fizikal-companion:0.3.0`, with Linux amd64 and
+The image is `ghcr.io/roeidalm/fizikal-companion:0.3.1`, with Linux amd64 and
 arm64 variants. The interface is bound to http://127.0.0.1:8188. For remote
 access, use an SSH tunnel or your existing authenticated reverse proxy.
 The first visit offers demo setup; its server key is generated locally.
@@ -28,7 +28,7 @@ in the repository, container image, integration ZIP, or release assets.
 `FIZIKAL_IMAGE` can override the default image with an exact version or digest:
 
 ```sh
-FIZIKAL_IMAGE=ghcr.io/roeidalm/fizikal-companion:0.3.0 docker compose up -d
+FIZIKAL_IMAGE=ghcr.io/roeidalm/fizikal-companion:0.3.1 docker compose up -d
 ```
 
 ## Upgrades and moving hosts

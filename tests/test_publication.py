@@ -1,6 +1,7 @@
 import importlib.util
 import hashlib
 import json
+import os
 import subprocess
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -12,6 +13,27 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class PublicationTests(TestCase):
+    def test_renovate_branch_public_identity_passes_but_unreviewed_author_does_not(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            subprocess.run(["git", "init", "-b", "main", str(root)], check=True, capture_output=True)
+            def commit(name, email, filename, github_committer=False):
+                (root / filename).write_text("Reviewed public fixture.\n")
+                subprocess.run(["git", "-C", str(root), "add", "."], check=True, capture_output=True)
+                env = os.environ.copy()
+                if github_committer:
+                    env.update(GIT_COMMITTER_NAME="GitHub", GIT_COMMITTER_EMAIL="noreply@github.com")
+                subprocess.run(["git", "-C", str(root), "-c", f"user.name={name}",
+                    "-c", f"user.email={email}", "-c", "commit.gpgsign=false", "-c", "core.hooksPath=/dev/null",
+                    "commit", "-m", "Fixture"], check=True, capture_output=True, env=env)
+            commit("Fizikal Companion contributors", "maintainers@example.invalid", "README.md")
+            subprocess.run(["git", "-C", str(root), "checkout", "-b", "renovate/configure"], check=True, capture_output=True)
+            commit("renovate[bot]", "29139614+renovate[bot]@users.noreply.github.com", "renovate.txt", True)
+            subprocess.run(["git", "-C", str(root), "checkout", "main"], check=True, capture_output=True)
+            assert audit(root)["passed"]
+            commit("Unreviewed fixture author", "unreviewed@example.invalid", "another.txt")
+            assert not audit(root)["passed"]
+
     def test_runtime_state_is_refused_even_without_a_known_secret_pattern(self):
         from scripts.audit_publication import runtime_path
         for name in ["settings.json", "state/demo-state.json", "credentials.json", "runtime/notes.txt",

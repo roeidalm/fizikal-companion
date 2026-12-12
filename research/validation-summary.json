@@ -4,7 +4,7 @@
   "application": {
     "inherited_unchanged_files": 183,
     "inherited_routes": 86,
-    "python_tests_passed": 590,
+    "python_tests_passed": 591,
     "javascript_tests_passed": 114,
     "home_assistant_tests_passed": 26,
     "container_tests_passed": 532
